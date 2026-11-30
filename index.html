@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>PlatoIT — Complete QA Engineering, Automation &amp; Freelance QA Partner</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur transition-shadow duration-200">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
+        <img
+          src="images/PlatoITLogo.png"
+          alt="PlatoIT Logo"
+          class="h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+        />
+        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+          Plato<span class="text-blue-600">IT</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
+        <a href="index.html" class="font-semibold text-blue-600">Home</a>
+        <a href="frameworks.html" class="transition hover:text-blue-600">Live Frameworks</a>
+        <a href="join-qa.html" class="transition hover:text-blue-600">Join QA Network</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button
+          type="button"
+          data-open-cal-modal
+          class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow"
+        >
+          Start a Conversation
+        </button>
+        <button id="mobile-menu-btn" type="button" class="rounded-lg border border-slate-300 p-2 text-slate-700 transition hover:bg-slate-100 md:hidden" aria-label="Toggle Menu">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-slate-50 px-4 py-3 md:hidden">
+      <div class="flex flex-col space-y-2.5 text-sm font-medium text-slate-700">
+        <a href="index.html" class="mobile-link text-blue-600">Home</a>
+        <a href="frameworks.html" class="mobile-link hover:text-blue-600">Live Frameworks</a>
+        <a href="join-qa.html" class="mobile-link hover:text-blue-600">Join QA Network</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Compact, High-Impact Hero Section -->
+    <section class="bg-gradient-to-b from-slate-50 to-white py-10 sm:py-14">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="max-w-4xl hero-enter">
+          <span class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-blue-700">
+            <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Framework Creation • Maintenance • Dedicated QA • Hourly Support
+          </span>
+
+          <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.15]">
+            Whatever Your QA Need Is—Framework Creation, Maintenance, Dedicated QA, or Hourly Support—We Deliver.
+          </h1>
+
+          <p class="mt-4 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            Looking for a dependable QA partner you can trust long term? Backed by <strong class="font-semibold text-slate-900">11+ years of QA engineering experience</strong>, we build automation from scratch, stabilize and maintain existing suites, provide dedicated freelance QA specialists, or support your team flexibly by the hour.
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-3.5">
+            <button
+              type="button"
+              data-open-cal-modal
+              class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md"
+            >
+              Book a 15-Min Discovery Call →
+            </button>
+            <a href="frameworks.html" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-slate-50">
+              Explore Live Frameworks →
+            </a>
+          </div>
+
+          <div class="mt-7 border-t border-slate-200 pt-4">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Multi-Stack QA &amp; Engineering Coverage</p>
+            <div class="mt-2.5 flex flex-wrap gap-2 text-xs font-medium text-slate-700">
+              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Framework Creation</span>
+              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Framework Maintenance</span>
+              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Dedicated QA Freelancing</span>
+              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Hourly Support</span>
+              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Playwright • Selenium • Java • Python</span>
+              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">API • Database • CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engagement Models Section -->
+    <section id="services" class="border-t border-slate-200 bg-slate-50/70 py-10 sm:py-12">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="reveal-on-scroll max-w-3xl">
+          <h2 class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Engage Us the Way Your Team Works Best
+          </h2>
+          <p class="mt-1.5 text-sm text-slate-600 sm:text-base">
+            Start with one priority and scale smoothly—whether building fresh automation, maintaining existing suites, or bringing on dedicated QA support.
+          </p>
+        </div>
+
+        <div class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-blue-300 hover:shadow-md">
+            <div>
+              <span class="inline-block rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">Build From Scratch</span>
+              <h3 class="mt-3 text-lg font-bold text-slate-900">Framework Creation</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+                Scalable Web, API, and Database automation architectures built cleanly with CI/CD pipelines and clear documentation.
+              </p>
+            </div>
+            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              Plan a Framework Build →
+            </button>
+          </div>
+
+          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-emerald-300 hover:shadow-md">
+            <div>
+              <span class="inline-block rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">Stabilize &amp; Scale</span>
+              <h3 class="mt-3 text-lg font-bold text-slate-900">Framework Maintenance</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+                Ongoing upkeep, flaky-test cleanup, locator/API updates, test expansion, and refactoring so your suite stays dependable.
+              </p>
+            </div>
+            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              Fix &amp; Maintain Your Suite →
+            </button>
+          </div>
+
+          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border-2 border-blue-600 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md">
+            <div>
+              <span class="inline-block rounded-full bg-blue-600 px-2.5 py-0.5 text-xs font-semibold text-white">Ongoing Partner</span>
+              <h3 class="mt-3 text-lg font-bold text-slate-900">Dedicated QA Freelancing</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+                Dedicated senior QA ownership across sprints, releases, test planning, automation reviews, and quality standards.
+              </p>
+            </div>
+            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              Hire Dedicated QA →
+            </button>
+          </div>
+
+          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-amber-300 hover:shadow-md">
+            <div>
+              <span class="inline-block rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-800">Pay As Needed</span>
+              <h3 class="mt-3 text-lg font-bold text-slate-900">Hourly &amp; Sprint Support</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+                Flexible hourly consulting, architecture reviews, debugging help, or focused sprints whenever you need extra QA bandwidth.
+              </p>
+            </div>
+            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              Book Hourly Support →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Teams Choose PlatoIT -->
+    <section class="border-t border-slate-200 bg-white py-10 sm:py-12">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="reveal-on-scroll max-w-2xl">
+          <h2 class="text-2xl font-bold text-slate-900 sm:text-3xl">Why Teams Come Here for Better QA</h2>
+          <p class="mt-1 text-sm text-slate-600 sm:text-base">
+            Practical engineering depth that attracts long-term collaboration—not just one-off patch fixes.
+          </p>
+        </div>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
+            <h3 class="font-bold text-slate-900">11+ Years QA Mastery</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Seasoned leadership across UI, API, database, and CI/CD automation for mission-critical software.</p>
+          </div>
+          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
+            <h3 class="font-bold text-slate-900">Any Stack, Any Stage</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Comfortable stepping into greenfield builds, existing frameworks, or fast-moving product teams.</p>
+          </div>
+          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
+            <h3 class="font-bold text-slate-900">Transparent Execution</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Clear progress updates, clean commits, and dependable overlap hours for global teams.</p>
+          </div>
+          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
+            <h3 class="font-bold text-slate-900">Scalable Support</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Start with hands-on senior QA delivery and expand support seamlessly as your product grows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Direct Contact Section -->
+    <section id="book-call" class="border-t border-slate-200 bg-blue-50/70 py-10 sm:py-12">
+      <div class="reveal-on-scroll mx-auto max-w-4xl px-4 text-center sm:px-6">
+        <h2 class="text-2xl font-bold text-slate-900 sm:text-3xl">Let’s Solve Your QA &amp; Automation Needs</h2>
+        <p class="mx-auto mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
+          Tell us what you need—framework creation, maintenance, dedicated QA, or hourly support—and we’ll set up a practical plan.
+        </p>
+        <div class="mt-5 flex flex-wrap justify-center gap-3.5">
+          <button
+            type="button"
+            data-open-cal-modal
+            class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md"
+          >
+            Book a 15-Min Discovery Call →
+          </button>
+          <button
+            type="button"
+            data-open-email-modal
+            class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-slate-50"
+          >
+            Send Direct Message (contact@platoit.com)
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cal.com Popup Modal -->
+  <div
+    id="cal-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cal-modal-title"
+  >
+    <div class="relative w-full max-w-4xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-200 bg-slate-50 px-5 py-3.5">
+        <div>
+          <h3 id="cal-modal-title" class="text-base font-bold text-slate-900">
+            Book a 15-Min QA Discovery Call
+          </h3>
+          <p class="text-xs text-slate-500">
+            Times shown automatically in your local time zone
+          </p>
+        </div>
+        <button
+          id="close-cal-modal"
+          type="button"
+          class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100"
+          aria-label="Close booking popup"
+        >
+          ✕ Close
+        </button>
+      </div>
+
+      <div class="bg-white">
+        <iframe
+          id="cal-modal-iframe"
+          data-src="https://cal.com/plato-it-chandan-maharana-platoit/15min?embed=true&theme=light"
+          title="Schedule a 15-Min QA Discovery Call with Chandan Maharana"
+          class="h-[600px] w-full border-0"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email Message Popup Modal -->
+  <div
+    id="email-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="email-modal-title"
+  >
+    <div class="relative w-full max-w-lg overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-200 bg-slate-50 px-5 py-3.5">
+        <div>
+          <h3 id="email-modal-title" class="text-base font-bold text-slate-900">
+            Send a Direct Message
+          </h3>
+          <p class="text-xs text-slate-500">
+            Goes directly to contact@platoit.com
+          </p>
+        </div>
+        <button
+          id="close-email-modal"
+          type="button"
+          class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100"
+          aria-label="Close email popup"
+        >
+          ✕ Close
+        </button>
+      </div>
+
+      <form id="direct-email-form" class="space-y-4 p-5">
+        <!-- Honeypot field to block automated spam bots -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+        <input type="hidden" name="form_source" value="PlatoIT Direct Message Modal" />
+
+        <div>
+          <label for="sender-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">
+            Your Name *
+          </label>
+          <input
+            id="sender-name"
+            name="name"
+            type="text"
+            maxlength="120"
+            required
+            placeholder="Your full name"
+            class="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+          />
+        </div>
+
+        <div>
+          <label for="sender-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">
+            Your Email Address *
+          </label>
+          <input
+            id="sender-email"
+            name="email"
+            type="email"
+            maxlength="180"
+            required
+            placeholder="you@company.com"
+            class="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+          />
+        </div>
+
+        <div>
+          <label for="email-subject" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">
+            Subject *
+          </label>
+          <input
+            id="email-subject"
+            name="subject"
+            type="text"
+            maxlength="200"
+            required
+            placeholder="e.g., Automation Framework / Dedicated QA Support"
+            class="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+          />
+        </div>
+
+        <div>
+          <label for="email-body" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">
+            Message *
+          </label>
+          <textarea
+            id="email-body"
+            name="message"
+            rows="4"
+            maxlength="3000"
+            required
+            placeholder="Share your tech stack, timeline, or how we can help..."
+            class="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+          ></textarea>
+        </div>
+
+        <p id="email-status" role="status" class="hidden rounded-lg px-3 py-2 text-xs font-medium"></p>
+
+        <div class="flex items-center justify-end gap-2.5 pt-1">
+          <button
+            type="button"
+            id="cancel-email-btn"
+            class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            id="send-email-btn"
+            class="rounded-lg bg-blue-600 px-5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700"
+          >
+            Send Email →
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer: LinkedIn, X & Contact Details -->
+  <footer class="border-t border-slate-800 bg-slate-900 py-9 text-sm text-slate-300">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="grid gap-6 md:grid-cols-3">
+        <div>
+          <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
+            <span class="inline-flex h-11 items-center justify-center rounded-lg bg-white px-2 py-1">
+              <img
+                src="images/PlatoITLogo.png"
+                alt="PlatoIT Logo"
+                class="h-8 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+              />
+            </span>
+            <span class="text-xl font-extrabold tracking-tight text-white">
+              Plato<span class="text-blue-400">IT</span>
+            </span>
+          </a>
+          <p class="mt-2.5 text-xs leading-relaxed text-slate-400">
+            QA framework creation, framework maintenance, dedicated QA freelancing, and flexible hourly support.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Connect on Social</h3>
+          <ul class="mt-2.5 space-y-2 text-sm">
+            <li>
+              <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-200 transition hover:translate-x-0.5 hover:text-blue-400">
+                <span>LinkedIn</span>
+                <span class="text-xs text-slate-400">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/your-x-handle" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-200 transition hover:translate-x-0.5 hover:text-blue-400">
+                <span>X (Twitter)</span>
+                <span class="text-xs text-slate-400">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Contact Details</h3>
+          <ul class="mt-2.5 space-y-1.5 text-xs text-slate-300">
+            <li>
+              <span class="text-slate-400">Email:</span>
+              <button type="button" data-open-email-modal class="ml-1 font-medium text-blue-400 hover:underline">
+                contact@platoit.com
+              </button>
+            </li>
+            <li>
+              <span class="text-slate-400">Phone / WhatsApp:</span>
+              <a href="tel:+919884006084" class="ml-1 text-slate-200 hover:underline">+91 98840 6084</a>
+            </li>
+            <li>
+              <span class="text-slate-400">Location &amp; Hours:</span>
+              <span class="ml-1 text-slate-200">India (IST) • Remote Worldwide</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-7 border-t border-slate-800 pt-4 text-center text-xs text-slate-500 sm:text-left">
+        © 2026 PlatoIT. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mnpdkvov';
+
+      // 1. Cal.com Modal Logic
+      const calModal = document.getElementById('cal-modal');
+      const calIframe = document.getElementById('cal-modal-iframe');
+      const closeCalBtn = document.getElementById('close-cal-modal');
+      const openCalTriggers = document.querySelectorAll('[data-open-cal-modal]');
+
+      function openCalModal() {
+        if (!calIframe.src && calIframe.dataset.src) {
+          calIframe.src = calIframe.dataset.src;
+        }
+        calModal.classList.remove('hidden');
+        calModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeCalModal() {
+        calModal.classList.add('hidden');
+        calModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      openCalTriggers.forEach((btn) => btn.addEventListener('click', openCalModal));
+      closeCalBtn.addEventListener('click', closeCalModal);
+      calModal.addEventListener('click', (event) => {
+        if (event.target === calModal) closeCalModal();
+      });
+
+      // 2. Email Popup Modal Logic (No DB -> Direct to Formspree / Email)
+      const emailModal = document.getElementById('email-modal');
+      const closeEmailBtn = document.getElementById('close-email-modal');
+      const cancelEmailBtn = document.getElementById('cancel-email-btn');
+      const openEmailTriggers = document.querySelectorAll('[data-open-email-modal]');
+      const emailForm = document.getElementById('direct-email-form');
+      const emailStatus = document.getElementById('email-status');
+      const sendEmailBtn = document.getElementById('send-email-btn');
+
+      function openEmailModal() {
+        emailStatus.classList.add('hidden');
+        emailModal.classList.remove('hidden');
+        emailModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('sender-name').focus();
+      }
+
+      function closeEmailModal() {
+        emailModal.classList.add('hidden');
+        emailModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      openEmailTriggers.forEach((btn) => btn.addEventListener('click', openEmailModal));
+      closeEmailBtn.addEventListener('click', closeEmailModal);
+      cancelEmailBtn.addEventListener('click', closeEmailModal);
+      emailModal.addEventListener('click', (event) => {
+        if (event.target === emailModal) closeEmailModal();
+      });
+
+      emailForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        const formData = new FormData(emailForm);
+        if (formData.get('_gotcha')) {
+          return;
+        }
+
+        if (!FORMSPREE_ENDPOINT || FORMSPREE_ENDPOINT.includes('YOUR_FORMSPREE_FORM_ID')) {
+          emailStatus.textContent = 'Form endpoint not configured yet. Please set your Formspree URL.';
+          emailStatus.className = 'rounded-lg bg-amber-50 px-3 py-2 text-xs font-medium text-amber-800';
+          return;
+        }
+
+        sendEmailBtn.disabled = true;
+        sendEmailBtn.textContent = 'Sending...';
+        emailStatus.classList.add('hidden');
+
+        try {
+          const response = await fetch(FORMSPREE_ENDPOINT, {
+            method: 'POST',
+            body: formData,
+            headers: { Accept: 'application/json' },
+          });
+
+          if (response.ok) {
+            emailStatus.textContent = 'Message sent! We will get back to you shortly.';
+            emailStatus.className = 'rounded-lg bg-emerald-50 px-3 py-2 text-xs font-medium text-emerald-800';
+            emailForm.reset();
+            setTimeout(closeEmailModal, 1400);
+          } else {
+            throw new Error('Submission failed');
+          }
+        } catch (err) {
+          emailStatus.textContent = 'Could not send right now. Please try again or email contact@platoit.com directly.';
+          emailStatus.className = 'rounded-lg bg-red-50 px-3 py-2 text-xs font-medium text-red-700';
+        } finally {
+          sendEmailBtn.disabled = false;
+          sendEmailBtn.textContent = 'Send Email →';
+        }
+      });
+
+      // Close whichever modal is open on Esc
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          if (!calModal.classList.contains('hidden')) closeCalModal();
+          if (!emailModal.classList.contains('hidden')) closeEmailModal();
+        }
+      });
+    })();
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

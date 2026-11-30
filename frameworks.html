@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Live Frameworks — PlatoIT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
+        <img
+          src="images/PlatoITLogo.png"
+          alt="PlatoIT Logo"
+          class="h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+        />
+        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+          Plato<span class="text-blue-600">IT</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
+        <a href="index.html" class="transition hover:text-blue-600">Home</a>
+        <a href="frameworks.html" class="font-semibold text-blue-600">Live Frameworks</a>
+        <a href="join-qa.html" class="transition hover:text-blue-600">Join QA Network</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="index.html#book-call" class="rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700">
+          Start a Conversation
+        </a>
+        <button id="mobile-menu-btn" type="button" class="rounded-lg border border-slate-300 p-2 text-slate-700 hover:bg-slate-100 md:hidden" aria-label="Toggle Menu">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-slate-50 px-4 py-4 md:hidden">
+      <div class="flex flex-col space-y-3 text-sm font-medium text-slate-700">
+        <a href="index.html" class="mobile-link hover:text-blue-600">Home</a>
+        <a href="frameworks.html" class="mobile-link text-blue-600">Live Frameworks</a>
+        <a href="join-qa.html" class="mobile-link hover:text-blue-600">Join QA Network</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <div class="max-w-3xl">
+      <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Reference Architectures &amp; Engineering Proof</span>
+      <h1 class="mt-2 text-3xl font-extrabold text-slate-900 sm:text-4xl">Live Frameworks Across Java, Playwright &amp; Python</h1>
+      <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+        Whether you need a brand-new framework built from scratch or want an experienced architect to maintain and scale your existing suite, these templates show how we structure clean, maintainable automation.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/50 p-6 transition hover:border-blue-300 hover:bg-white hover:shadow-md">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-amber-800">Java 17 + Selenium 4</span>
+            <span class="text-xs font-medium text-emerald-600">● Framework 1</span>
+          </div>
+          <h2 class="mt-3 text-lg font-bold text-slate-900">Java Web + API Hybrid Suite</h2>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">
+            Maven framework combining Selenium 4 Page Object Model, ThreadLocal parallel drivers, RestAssured API setup, Allure reports, and GitHub Actions CI.
+          </p>
+        </div>
+        <div class="mt-5 flex items-center gap-4 border-t border-slate-200 pt-4 text-xs font-semibold">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+          <a href="index.html#book-call" class="text-slate-600 hover:text-slate-900 hover:underline">Request Custom Build ▸</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/50 p-6 transition hover:border-blue-300 hover:bg-white hover:shadow-md">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-amber-800">Java + RestAssured + SQL</span>
+            <span class="text-xs font-medium text-emerald-600">● Framework 2</span>
+          </div>
+          <h2 class="mt-3 text-lg font-bold text-slate-900">Java API &amp; Database Validation</h2>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">
+            Backend verification suite using RestAssured, HikariCP/JDBC, Dockerized PostgreSQL, JSON schema &amp; subset assertions, and automated DB state checks.
+          </p>
+        </div>
+        <div class="mt-5 flex items-center gap-4 border-t border-slate-200 pt-4 text-xs font-semibold">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+          <a href="index.html#book-call" class="text-slate-600 hover:text-slate-900 hover:underline">Request Custom Build ▸</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/50 p-6 transition hover:border-blue-300 hover:bg-white hover:shadow-md">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">Playwright + TypeScript</span>
+            <span class="text-xs font-medium text-emerald-600">● Framework 3</span>
+          </div>
+          <h2 class="mt-3 text-lg font-bold text-slate-900">Playwright Web + API Suite</h2>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">
+            Fast TypeScript end-to-end suite featuring APIRequestContext token setup, parallel worker sharding, Trace Viewer debugging, and HTML/Allure reports.
+          </p>
+        </div>
+        <div class="mt-5 flex items-center gap-4 border-t border-slate-200 pt-4 text-xs font-semibold">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+          <a href="index.html#book-call" class="text-slate-600 hover:text-slate-900 hover:underline">Request Custom Build ▸</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/50 p-6 transition hover:border-blue-300 hover:bg-white hover:shadow-md">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">Playwright API + Postgres</span>
+            <span class="text-xs font-medium text-emerald-600">● Framework 4</span>
+          </div>
+          <h2 class="mt-3 text-lg font-bold text-slate-900">Playwright API &amp; DB Verification</h2>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">
+            Headless service-layer test framework pairing Playwright APIRequestContext with PostgreSQL queries, schema validation, and Docker Compose setup.
+          </p>
+        </div>
+        <div class="mt-5 flex items-center gap-4 border-t border-slate-200 pt-4 text-xs font-semibold">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+          <a href="index.html#book-call" class="text-slate-600 hover:text-slate-900 hover:underline">Request Custom Build ▸</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/50 p-6 transition hover:border-blue-300 hover:bg-white hover:shadow-md">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-blue-800">Python + Pytest + Playwright</span>
+            <span class="text-xs font-medium text-emerald-600">● Framework 5</span>
+          </div>
+          <h2 class="mt-3 text-lg font-bold text-slate-900">Python Full-Stack UI + API Suite</h2>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">
+            Modular Pytest framework leveraging Playwright-Python, Requests, pytest-xdist parallel runs, reusable fixtures, Allure reporting, and GitHub Actions CI.
+          </p>
+        </div>
+        <div class="mt-5 flex items-center gap-4 border-t border-slate-200 pt-4 text-xs font-semibold">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+          <a href="index.html#book-call" class="text-slate-600 hover:text-slate-900 hover:underline">Request Custom Build ▸</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/50 p-6 transition hover:border-blue-300 hover:bg-white hover:shadow-md">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-blue-800">Python + Pydantic + SQL</span>
+            <span class="text-xs font-medium text-emerald-600">● Framework 6</span>
+          </div>
+          <h2 class="mt-3 text-lg font-bold text-slate-900">Python API &amp; DB Integrity Suite</h2>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">
+            Backend validation combining Requests, Pydantic strict schema assertions, SQLAlchemy/psycopg2 database verification, and Dockerized execution.
+          </p>
+        </div>
+        <div class="mt-5 flex items-center gap-4 border-t border-slate-200 pt-4 text-xs font-semibold">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+          <a href="index.html#book-call" class="text-slate-600 hover:text-slate-900 hover:underline">Request Custom Build ▸</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-slate-900 py-12 text-sm text-slate-300">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="grid gap-8 md:grid-cols-3">
+        <div>
+          <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
+            <span class="inline-flex h-11 items-center justify-center rounded-lg bg-white px-2 py-1">
+              <img
+                src="images/PlatoITLogo.png"
+                alt="PlatoIT Logo"
+                class="h-8 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+              />
+            </span>
+            <span class="text-xl font-extrabold tracking-tight text-white">
+              Plato<span class="text-blue-400">IT</span>
+            </span>
+          </a>
+          <p class="mt-3 text-xs leading-relaxed text-slate-400">
+            QA framework creation, framework maintenance, dedicated QA freelancing, and flexible hourly engineering support.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Connect on Social</h3>
+          <ul class="mt-3 space-y-2.5 text-sm">
+            <li>
+              <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
+                <span>LinkedIn</span>
+                <span class="text-xs text-slate-400">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/your-x-handle" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
+                <span>X (Twitter)</span>
+                <span class="text-xs text-slate-400">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Contact Details</h3>
+          <ul class="mt-3 space-y-2 text-xs text-slate-300">
+            <li>
+              <span class="text-slate-400">Email:</span>
+              <a href="mailto:contact@platoit.com" class="ml-1 font-medium text-blue-400 hover:underline">contact@platoit.com</a>
+            </li>
+            <li>
+              <span class="text-slate-400">Phone / WhatsApp:</span>
+              <a href="tel:+919884006084" class="ml-1 text-slate-200 hover:underline">+91 98840 6084</a>
+            </li>
+            <li>
+              <span class="text-slate-400">Location &amp; Hours:</span>
+              <span class="ml-1 text-slate-200">India (IST) • Remote Worldwide</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:text-left">
+        © 2026 PlatoIT. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

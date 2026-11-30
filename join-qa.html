@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Join Vetted QA Network — PlatoIT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
+        <img
+          src="images/PlatoITLogo.png"
+          alt="PlatoIT Logo"
+          class="h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+        />
+        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+          Plato<span class="text-blue-600">IT</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
+        <a href="index.html" class="transition hover:text-blue-600">Home</a>
+        <a href="frameworks.html" class="transition hover:text-blue-600">Live Frameworks</a>
+        <a href="join-qa.html" class="font-semibold text-blue-600">Join QA Network</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="index.html#book-call" class="rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700">
+          Start a Conversation
+        </a>
+        <button id="mobile-menu-btn" type="button" class="rounded-lg border border-slate-300 p-2 text-slate-700 hover:bg-slate-100 md:hidden" aria-label="Toggle Menu">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-slate-50 px-4 py-4 md:hidden">
+      <div class="flex flex-col space-y-3 text-sm font-medium text-slate-700">
+        <a href="index.html" class="mobile-link hover:text-blue-600">Home</a>
+        <a href="frameworks.html" class="mobile-link hover:text-blue-600">Live Frameworks</a>
+        <a href="join-qa.html" class="mobile-link text-blue-600">Join QA Network</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-2xl px-4 py-14 sm:px-6">
+    <span class="text-xs font-bold uppercase tracking-wider text-blue-600">For QA &amp; SDET Professionals</span>
+    <h1 class="mt-2 text-3xl font-extrabold text-slate-900">Join the PlatoIT Freelance QA Bench</h1>
+    <p class="mt-2 text-sm leading-relaxed text-slate-600">
+      Register your core testing skills and weekly availability so we can bring you in on framework builds, maintenance support, and dedicated QA engagements.
+    </p>
+
+    <form id="qa-register-form" class="mt-8 space-y-5 rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-8">
+      <!-- Honeypot field to block automated spam bots -->
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+      <input type="hidden" name="form_source" value="PlatoIT QA Bench Registration" />
+
+      <div>
+        <label for="qa-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Full Name *</label>
+        <input id="qa-name" name="full_name" type="text" maxlength="120" required placeholder="e.g., Rahul Sharma" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none" />
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div>
+          <label for="qa-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Email Address *</label>
+          <input id="qa-email" name="email" type="email" maxlength="180" required placeholder="rahul@example.com" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none" />
+        </div>
+        <div>
+          <label for="qa-exp" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Years of QA Experience *</label>
+          <input id="qa-exp" name="experience_years" type="number" min="1" max="40" required placeholder="e.g., 5" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label for="qa-linkedin" class="block text-xs font-bold uppercase tracking-wider text-slate-700">LinkedIn or GitHub Profile URL *</label>
+        <input id="qa-linkedin" name="profile_url" type="url" maxlength="300" required placeholder="https://linkedin.com/in/yourprofile" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="qa-stack" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Primary Testing Stack *</label>
+        <select id="qa-stack" name="primary_stack" required class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+          <option value="">Select your strongest area...</option>
+          <option value="Java + Selenium">Java + Selenium Automation</option>
+          <option value="Playwright (TS/JS)">Playwright (TypeScript / JavaScript)</option>
+          <option value="Python + Pytest">Python + Pytest Automation</option>
+          <option value="API & Database Testing">API &amp; Database Automation</option>
+          <option value="Mobile (Appium)">Mobile Automation (Appium)</option>
+          <option value="Performance (JMeter/k6)">Performance Testing (JMeter / k6)</option>
+          <option value="Manual / Functional QA">Manual / Functional QA</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="qa-availability" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Weekly Freelance Availability *</label>
+        <select id="qa-availability" name="weekly_availability" required class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+          <option value="10-15 hrs/week">10–15 Hours / Week (Part-Time)</option>
+          <option value="20+ hrs/week">20+ Hours / Week</option>
+          <option value="Weekends Only">Weekends Only</option>
+        </select>
+      </div>
+
+      <button id="qa-submit-btn" type="submit" class="w-full rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700">
+        Submit QA Profile →
+      </button>
+
+      <div id="qa-form-status" role="status" class="hidden rounded-lg p-4 text-sm"></div>
+    </form>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-slate-900 py-12 text-sm text-slate-300">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="grid gap-8 md:grid-cols-3">
+        <div>
+          <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
+            <span class="inline-flex h-11 items-center justify-center rounded-lg bg-white px-2 py-1">
+              <img
+                src="images/PlatoITLogo.png"
+                alt="PlatoIT Logo"
+                class="h-8 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+              />
+            </span>
+            <span class="text-xl font-extrabold tracking-tight text-white">
+              Plato<span class="text-blue-400">IT</span>
+            </span>
+          </a>
+          <p class="mt-3 text-xs leading-relaxed text-slate-400">
+            QA framework creation, framework maintenance, dedicated QA freelancing, and flexible hourly engineering support.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Connect on Social</h3>
+          <ul class="mt-3 space-y-2.5 text-sm">
+            <li>
+              <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
+                <span>LinkedIn</span>
+                <span class="text-xs text-slate-400">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/your-x-handle" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
+                <span>X (Twitter)</span>
+                <span class="text-xs text-slate-400">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Contact Details</h3>
+          <ul class="mt-3 space-y-2 text-xs text-slate-300">
+            <li>
+              <span class="text-slate-400">Email:</span>
+              <a href="mailto:contact@platoit.com" class="ml-1 font-medium text-blue-400 hover:underline">contact@platoit.com</a>
+            </li>
+            <li>
+              <span class="text-slate-400">Phone / WhatsApp:</span>
+              <a href="tel:+919884006084" class="ml-1 text-slate-200 hover:underline">+91 98840 6084</a>
+            </li>
+            <li>
+              <span class="text-slate-400">Location &amp; Hours:</span>
+              <span class="ml-1 text-slate-200">India (IST) • Remote Worldwide</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:text-left">
+        © 2026 PlatoIT. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mnpdkvov';
+
+      const form = document.getElementById('qa-register-form');
+      const statusBox = document.getElementById('qa-form-status');
+      const submitBtn = document.getElementById('qa-submit-btn');
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        const formData = new FormData(form);
+        if (formData.get('_gotcha')) {
+          return;
+        }
+
+        const profileUrl = String(formData.get('profile_url') || '').trim();
+        if (!profileUrl.startsWith('https://') && !profileUrl.startsWith('http://')) {
+          statusBox.textContent = 'Please enter a valid http:// or https:// profile URL.';
+          statusBox.className = 'rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-700';
+          return;
+        }
+
+        if (!FORMSPREE_ENDPOINT || FORMSPREE_ENDPOINT.includes('YOUR_FORMSPREE_FORM_ID')) {
+          statusBox.textContent = 'Form endpoint not configured yet. Please set your Formspree URL.';
+          statusBox.className = 'rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800';
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+        statusBox.classList.add('hidden');
+
+        try {
+          const response = await fetch(FORMSPREE_ENDPOINT, {
+            method: 'POST',
+            body: formData,
+            headers: { Accept: 'application/json' },
+          });
+
+          if (response.ok) {
+            statusBox.textContent = 'Profile submitted! Your details have been sent to contact@platoit.com.';
+            statusBox.className = 'rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-800';
+            form.reset();
+          } else {
+            throw new Error('Submission failed');
+          }
+        } catch (err) {
+          statusBox.textContent = 'Could not submit right now. Please try again or email contact@platoit.com directly.';
+          statusBox.className = 'rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-700';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Submit QA Profile →';
+        }
+      });
+    })();
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
