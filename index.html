@@ -5,12 +5,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>PlatoIT — Complete QA Engineering, Automation &amp; Freelance QA Partner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
   <link rel="stylesheet" href="assets/css/custom.css" />
 </head>
-<body class="bg-white text-slate-800 antialiased">
+<body class="bg-slate-50/40 font-sans text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+  <!-- Top Utility Bar -->
+  <div class="border-b border-slate-800 bg-slate-950 text-xs text-slate-300">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6">
+      <div class="flex items-center gap-2 font-mono text-[11px] text-slate-400">
+        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        <span>PLATOIT QUALITY ENGINEERING TEAM</span>
+        <span class="hidden text-slate-600 sm:inline">|</span>
+        <span class="hidden text-slate-400 sm:inline">UI • API • DATABASE • CI/CD</span>
+      </div>
+      <div class="flex items-center gap-4 text-[11px]">
+        <button type="button" data-open-email-modal class="text-slate-300 transition hover:text-blue-400">
+          contact@platoit.com
+        </button>
+        <a href="tel:+919884006084" class="font-mono text-slate-300 transition hover:text-blue-400">
+          +91 98840 06084
+        </a>
+      </div>
+    </div>
+  </div>
+
   <!-- Top Navigation -->
-  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur transition-shadow duration-200">
+  <header class="sticky top-0 z-50 border-b border-slate-200/90 bg-white/95 backdrop-blur-md transition-shadow duration-200">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
       <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
         <img
@@ -18,7 +54,7 @@
           alt="PlatoIT Logo"
           class="h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
         />
-        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+        <span class="font-display text-xl font-extrabold tracking-tight text-slate-900">
           Plato<span class="text-blue-600">IT</span>
         </span>
       </a>
@@ -33,7 +69,7 @@
         <button
           type="button"
           data-open-cal-modal
-          class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow"
+          class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-blue-600/20 transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md"
         >
           Start a Conversation
         </button>
@@ -55,158 +91,362 @@
   </header>
 
   <main>
-    <!-- Compact, High-Impact Hero Section -->
-    <section class="bg-gradient-to-b from-slate-50 to-white py-10 sm:py-14">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <div class="max-w-4xl hero-enter">
-          <span class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-blue-700">
-            <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            Framework Creation • Maintenance • Dedicated QA • Hourly Support
-          </span>
+    <!-- Hero Section with Live Pipeline / Architecture Console -->
+    <section class="relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 py-12 text-white sm:py-16">
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.22),transparent_50%)]"></div>
 
-          <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.15]">
-            Whatever Your QA Need Is—Framework Creation, Maintenance, Dedicated QA, or Hourly Support—We Deliver.
-          </h1>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid items-center gap-9 lg:grid-cols-12 hero-enter">
+          <div class="lg:col-span-7">
+            <span class="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-blue-300">
+              <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              Framework Creation • Maintenance • Dedicated QA • Hourly Support
+            </span>
 
-          <p class="mt-4 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
-            Looking for a dependable QA partner you can trust long term? Backed by <strong class="font-semibold text-slate-900">11+ years of QA engineering experience</strong>, we build automation from scratch, stabilize and maintain existing suites, provide dedicated freelance QA specialists, or support your team flexibly by the hour.
-          </p>
+            <h1 class="mt-4 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl sm:leading-[1.12]">
+              Whatever Your QA Need Is—Framework Creation, Maintenance, Dedicated QA, or Hourly Support—We Deliver.
+            </h1>
 
-          <div class="mt-6 flex flex-wrap items-center gap-3.5">
-            <button
-              type="button"
-              data-open-cal-modal
-              class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md"
-            >
-              Book a 15-Min Discovery Call →
-            </button>
-            <a href="frameworks.html" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-slate-50">
-              Explore Live Frameworks →
-            </a>
-          </div>
+            <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+              Looking for a dependable QA partner you can trust long term? We build automation from scratch, stabilize and maintain existing suites, provide dedicated freelance QA specialists, or support your team flexibly by the hour.
+            </p>
 
-          <div class="mt-7 border-t border-slate-200 pt-4">
-            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Multi-Stack QA &amp; Engineering Coverage</p>
-            <div class="mt-2.5 flex flex-wrap gap-2 text-xs font-medium text-slate-700">
-              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Framework Creation</span>
-              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Framework Maintenance</span>
-              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Dedicated QA Freelancing</span>
-              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Hourly Support</span>
-              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">Playwright • Selenium • Java • Python</span>
-              <span class="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/50">API • Database • CI/CD</span>
+            <div class="mt-7 flex flex-wrap items-center gap-3.5">
+              <button
+                type="button"
+                data-open-cal-modal
+                class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/25 transition duration-200 hover:-translate-y-0.5 hover:bg-blue-500"
+              >
+                Book a 15-Min Discovery Call →
+              </button>
+              <a href="frameworks.html" class="rounded-lg border border-slate-700 bg-slate-800/80 px-5 py-3 text-sm font-semibold text-slate-100 transition duration-200 hover:-translate-y-0.5 hover:border-slate-500 hover:bg-slate-800">
+                Explore Live Frameworks →
+              </a>
+            </div>
+
+            <div class="mt-8 border-t border-slate-800 pt-5">
+              <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-400">Multi-Stack QA &amp; Engineering Coverage</p>
+              <div class="mt-3 flex flex-wrap gap-2 text-xs font-medium text-slate-200">
+                <span class="rounded-md border border-slate-700/80 bg-slate-800/70 px-2.5 py-1 transition hover:border-blue-400/50">Framework Creation</span>
+                <span class="rounded-md border border-slate-700/80 bg-slate-800/70 px-2.5 py-1 transition hover:border-blue-400/50">Framework Maintenance</span>
+                <span class="rounded-md border border-slate-700/80 bg-slate-800/70 px-2.5 py-1 transition hover:border-blue-400/50">Dedicated QA Freelancing</span>
+                <span class="rounded-md border border-slate-700/80 bg-slate-800/70 px-2.5 py-1 transition hover:border-blue-400/50">Hourly Support</span>
+                <span class="rounded-md border border-slate-700/80 bg-slate-800/70 px-2.5 py-1 font-mono text-[11px] transition hover:border-blue-400/50">Playwright • Selenium • Java • Python</span>
+                <span class="rounded-md border border-slate-700/80 bg-slate-800/70 px-2.5 py-1 font-mono text-[11px] transition hover:border-blue-400/50">API • Database • CI/CD</span>
+              </div>
             </div>
           </div>
+
+          <!-- Right-Side Interactive Architecture & CI Telemetry Card -->
+          <aside class="lg:col-span-5">
+            <div class="overflow-hidden rounded-2xl border border-slate-700/80 bg-slate-900/95 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-slate-800 bg-slate-950/90 px-4 py-3">
+                <div class="flex items-center gap-1.5">
+                  <span class="h-2.5 w-2.5 rounded-full bg-rose-500/80"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-amber-400/80"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-emerald-400/80"></span>
+                  <span class="ml-2 font-mono text-[11px] text-slate-400">platoit-qa-pipeline.yml</span>
+                </div>
+                <span class="rounded bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-300">
+                  CI READY
+                </span>
+              </div>
+
+              <!-- Interactive Blueprint Switcher Tabs -->
+              <div class="grid grid-cols-3 border-b border-slate-800 bg-slate-900/80 font-mono text-[11px]">
+                <button
+                  type="button"
+                  data-blueprint-tab="hybrid"
+                  class="blueprint-tab border-b-2 border-blue-500 bg-blue-500/10 px-3 py-2.5 font-semibold text-blue-300 transition"
+                >
+                  UI + API
+                </button>
+                <button
+                  type="button"
+                  data-blueprint-tab="db"
+                  class="blueprint-tab border-b-2 border-transparent px-3 py-2.5 font-medium text-slate-400 transition hover:text-slate-200"
+                >
+                  API + SQL
+                </button>
+                <button
+                  type="button"
+                  data-blueprint-tab="cicd"
+                  class="blueprint-tab border-b-2 border-transparent px-3 py-2.5 font-medium text-slate-400 transition hover:text-slate-200"
+                >
+                  CI &amp; Reports
+                </button>
+              </div>
+
+              <div id="blueprint-panel" class="space-y-4 p-5">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <p id="blueprint-tag" class="font-mono text-[10px] uppercase tracking-wider text-blue-400">
+                      Architecture Blueprint • End-to-End
+                    </p>
+                    <h2 id="blueprint-title" class="mt-1 font-display text-base font-bold text-white">
+                      Browser Journeys + Service Contract Validation
+                    </h2>
+                  </div>
+                </div>
+
+                <p id="blueprint-desc" class="text-xs leading-relaxed text-slate-300">
+                  Clean page/component abstractions paired with token/API setup so test data is seeded fast and assertions verify both UI state and backend responses.
+                </p>
+
+                <div class="rounded-xl border border-slate-800 bg-slate-950 p-3.5 font-mono text-[11px] leading-relaxed text-slate-300">
+                  <div class="flex items-center justify-between text-slate-500">
+                    <span># Execution Flow</span>
+                    <span class="text-emerald-400">deterministic</span>
+                  </div>
+                  <div id="blueprint-flow" class="mt-2 space-y-1 text-slate-200">
+                    <div>1. Auth &amp; seed state via API context</div>
+                    <div>2. Execute sharded UI/E2E test specs</div>
+                    <div>3. Capture traces, screenshots &amp; Allure report</div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 pt-1 text-center font-mono">
+                  <div class="rounded-lg border border-slate-800 bg-slate-800/40 p-2">
+                    <div id="metric-1-val" class="text-xs font-bold text-white">UI + API</div>
+                    <div id="metric-1-lbl" class="text-[10px] text-slate-400">Unified Suite</div>
+                  </div>
+                  <div class="rounded-lg border border-slate-800 bg-slate-800/40 p-2">
+                    <div id="metric-2-val" class="text-xs font-bold text-emerald-400">Parallel</div>
+                    <div id="metric-2-lbl" class="text-[10px] text-slate-400">Sharded Runs</div>
+                  </div>
+                  <div class="rounded-lg border border-slate-800 bg-slate-800/40 p-2">
+                    <div id="metric-3-val" class="text-xs font-bold text-blue-400">Traces</div>
+                    <div id="metric-3-lbl" class="text-[10px] text-slate-400">Fast Triage</div>
+                  </div>
+                </div>
+
+                <div class="border-t border-slate-800 pt-3.5">
+                  <button
+                    type="button"
+                    data-open-email-modal
+                    class="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 text-xs font-semibold text-white transition hover:border-blue-500 hover:bg-blue-600"
+                  >
+                    Share Project Requirements →
+                  </button>
+                </div>
+              </div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
     <!-- Engagement Models Section -->
-    <section id="services" class="border-t border-slate-200 bg-slate-50/70 py-10 sm:py-12">
+    <section id="services" class="border-b border-slate-200 bg-white py-12 sm:py-14">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <div class="reveal-on-scroll max-w-3xl">
-          <h2 class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Engage Us the Way Your Team Works Best
-          </h2>
-          <p class="mt-1.5 text-sm text-slate-600 sm:text-base">
-            Start with one priority and scale smoothly—whether building fresh automation, maintaining existing suites, or bringing on dedicated QA support.
-          </p>
+        <div class="reveal-on-scroll flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-600">Engagement Models</span>
+            <h2 class="mt-1.5 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+              Engage Us the Way Your Team Works Best
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 sm:text-base">
+              Start with one priority and scale smoothly—whether building fresh automation, maintaining existing suites, or bringing on dedicated QA support.
+            </p>
+          </div>
+          <a href="frameworks.html" class="text-xs font-semibold text-blue-600 hover:underline">
+            View Reference Templates →
+          </a>
         </div>
 
-        <div class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-blue-300 hover:shadow-md">
+        <div class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <div class="reveal-on-scroll flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/40 p-6 shadow-xs transition duration-200 hover:-translate-y-1 hover:border-blue-300 hover:bg-white hover:shadow-md">
             <div>
-              <span class="inline-block rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">Build From Scratch</span>
-              <h3 class="mt-3 text-lg font-bold text-slate-900">Framework Creation</h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+              <span class="inline-block rounded-full bg-blue-100/80 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-blue-800">Build From Scratch</span>
+              <h3 class="mt-3.5 font-display text-lg font-bold text-slate-900">Framework Creation</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
                 Scalable Web, API, and Database automation architectures built cleanly with CI/CD pipelines and clear documentation.
               </p>
             </div>
-            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
-              Plan a Framework Build →
+            <button type="button" data-open-cal-modal class="mt-5 inline-flex items-center gap-1 text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              <span>Plan a Framework Build</span>
+              <span>→</span>
             </button>
           </div>
 
-          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-emerald-300 hover:shadow-md">
+          <div class="reveal-on-scroll flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/40 p-6 shadow-xs transition duration-200 hover:-translate-y-1 hover:border-emerald-300 hover:bg-white hover:shadow-md">
             <div>
-              <span class="inline-block rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">Stabilize &amp; Scale</span>
-              <h3 class="mt-3 text-lg font-bold text-slate-900">Framework Maintenance</h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+              <span class="inline-block rounded-full bg-emerald-100/80 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-emerald-800">Stabilize &amp; Scale</span>
+              <h3 class="mt-3.5 font-display text-lg font-bold text-slate-900">Framework Maintenance</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
                 Ongoing upkeep, flaky-test cleanup, locator/API updates, test expansion, and refactoring so your suite stays dependable.
               </p>
             </div>
-            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
-              Fix &amp; Maintain Your Suite →
+            <button type="button" data-open-cal-modal class="mt-5 inline-flex items-center gap-1 text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              <span>Fix &amp; Maintain Your Suite</span>
+              <span>→</span>
             </button>
           </div>
 
-          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border-2 border-blue-600 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md">
+          <div class="reveal-on-scroll relative flex flex-col justify-between rounded-2xl border-2 border-blue-600 bg-white p-6 shadow-md transition duration-200 hover:-translate-y-1 hover:shadow-lg">
             <div>
-              <span class="inline-block rounded-full bg-blue-600 px-2.5 py-0.5 text-xs font-semibold text-white">Ongoing Partner</span>
-              <h3 class="mt-3 text-lg font-bold text-slate-900">Dedicated QA Freelancing</h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
-                Dedicated senior QA ownership across sprints, releases, test planning, automation reviews, and quality standards.
+              <span class="inline-block rounded-full bg-blue-600 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-white">Ongoing Partner</span>
+              <h3 class="mt-3.5 font-display text-lg font-bold text-slate-900">Dedicated QA Freelancing</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Dedicated QA ownership across sprints, releases, test planning, automation reviews, and quality standards.
               </p>
             </div>
-            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
-              Hire Dedicated QA →
+            <button type="button" data-open-cal-modal class="mt-5 inline-flex items-center gap-1 text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              <span>Hire Dedicated QA</span>
+              <span>→</span>
             </button>
           </div>
 
-          <div class="reveal-on-scroll flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-amber-300 hover:shadow-md">
+          <div class="reveal-on-scroll flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/40 p-6 shadow-xs transition duration-200 hover:-translate-y-1 hover:border-amber-300 hover:bg-white hover:shadow-md">
             <div>
-              <span class="inline-block rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-800">Pay As Needed</span>
-              <h3 class="mt-3 text-lg font-bold text-slate-900">Hourly &amp; Sprint Support</h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+              <span class="inline-block rounded-full bg-amber-100/80 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-amber-900">Pay As Needed</span>
+              <h3 class="mt-3.5 font-display text-lg font-bold text-slate-900">Hourly &amp; Sprint Support</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
                 Flexible hourly consulting, architecture reviews, debugging help, or focused sprints whenever you need extra QA bandwidth.
               </p>
             </div>
-            <button type="button" data-open-cal-modal class="mt-4 inline-block text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
-              Book Hourly Support →
+            <button type="button" data-open-cal-modal class="mt-5 inline-flex items-center gap-1 text-left text-xs font-semibold text-blue-600 transition hover:translate-x-0.5 hover:underline">
+              <span>Book Hourly Support</span>
+              <span>→</span>
             </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Work (3-Step Process) -->
+    <section class="border-b border-slate-200 bg-slate-50/70 py-12 sm:py-14">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="reveal-on-scroll max-w-2xl">
+          <span class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-600">Delivery Workflow</span>
+          <h2 class="mt-1.5 font-display text-2xl font-bold text-slate-900 sm:text-3xl">How We Kick Off &amp; Deliver</h2>
+          <p class="mt-1.5 text-sm text-slate-600 sm:text-base">
+            A straightforward workflow designed to get your team clarity and working automation fast.
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <div class="reveal-on-scroll rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-blue-600">Step 01 • Discovery</span>
+              <span class="rounded-md bg-blue-50 px-2 py-0.5 font-mono text-[11px] font-semibold text-blue-700">15-Min Call</span>
+            </div>
+            <h3 class="mt-3 font-display text-lg font-bold text-slate-900">Scope &amp; Stack Assessment</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm">
+              We review your application stack, current test pain points, release cadence, and CI setup on a quick discovery call.
+            </p>
+          </div>
+
+          <div class="reveal-on-scroll rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-emerald-600">Step 02 • Execution</span>
+              <span class="rounded-md bg-emerald-50 px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-700">CI-Verified</span>
+            </div>
+            <h3 class="mt-3 font-display text-lg font-bold text-slate-900">Build, Stabilize, or Support</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm">
+              We write clean, structured test code, resolve flakiness, validate APIs and databases, and share regular progress updates.
+            </p>
+          </div>
+
+          <div class="reveal-on-scroll rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-700">Step 03 • Scale</span>
+              <span class="rounded-md bg-amber-50 px-2 py-0.5 font-mono text-[11px] font-semibold text-amber-800">Zero Lock-In</span>
+            </div>
+            <h3 class="mt-3 font-display text-lg font-bold text-slate-900">Smooth Handoff or Ongoing Care</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm">
+              Hand over clear documentation and CI workflows to your team, or keep us on retainer/hourly support as features evolve.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & What Sets PlatoIT Apart -->
+    <section id="vision" class="border-b border-slate-200 bg-white py-12 sm:py-14">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
+          <div class="reveal-on-scroll lg:col-span-6">
+            <span class="font-mono text-xs font-bold uppercase tracking-wider text-blue-600">Our Vision &amp; Engineering Philosophy</span>
+            <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+              Making Quality Engineering Predictable, Maintainable, and Effortless to Scale
+            </h2>
+            <p class="mt-3.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              Our vision is to bridge the gap between fast software delivery and rock-solid release confidence—giving product teams direct access to clean automation architectures, reliable suite maintenance, and on-demand QA ownership without agency overhead.
+            </p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Instead of treating QA as a bottleneck or handing over fragile scripts that break on the next release, we align quality directly with your engineering workflow so every ship is calm and verifiable.
+            </p>
+          </div>
+
+          <div class="reveal-on-scroll lg:col-span-6">
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/80 p-6 shadow-xs">
+              <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slate-800">What We Do Differently</h3>
+              <ul class="mt-4 space-y-4 text-xs leading-relaxed text-slate-600 sm:text-sm">
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-blue-600 font-mono text-xs font-bold text-white">01</span>
+                  <span><strong class="font-semibold text-slate-900">Full-Lifecycle Ownership:</strong> Where typical freelancers only write isolated scripts, we cover greenfield framework builds, flaky-test stabilization, ongoing maintenance, and sprint QA under one roof.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-emerald-600 font-mono text-xs font-bold text-white">02</span>
+                  <span><strong class="font-semibold text-slate-900">Full-Stack Verification (UI + API + DB):</strong> We validate backend contracts and database states alongside user flows so defects are caught at the source rather than slipping into production.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-amber-600 font-mono text-xs font-bold text-white">03</span>
+                  <span><strong class="font-semibold text-slate-900">Zero Lock-In, Clean Handoff:</strong> Every framework is structured for clarity, CI execution, and smooth ownership by your team—or ongoing support whenever you need it.</span>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Why Teams Choose PlatoIT -->
-    <section class="border-t border-slate-200 bg-white py-10 sm:py-12">
+    <section class="border-b border-slate-200 bg-slate-50/50 py-12 sm:py-14">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <div class="reveal-on-scroll max-w-2xl">
-          <h2 class="text-2xl font-bold text-slate-900 sm:text-3xl">Why Teams Come Here for Better QA</h2>
-          <p class="mt-1 text-sm text-slate-600 sm:text-base">
+          <span class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-600">Platform Advantage</span>
+          <h2 class="mt-1.5 font-display text-2xl font-bold text-slate-900 sm:text-3xl">Why Teams Come Here for Better QA</h2>
+          <p class="mt-1.5 text-sm text-slate-600 sm:text-base">
             Practical engineering depth that attracts long-term collaboration—not just one-off patch fixes.
           </p>
         </div>
 
-        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
-            <h3 class="font-bold text-slate-900">11+ Years QA Mastery</h3>
-            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Seasoned leadership across UI, API, database, and CI/CD automation for mission-critical software.</p>
+        <div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="reveal-on-scroll rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-sm">
+            <span class="font-mono text-[11px] font-bold text-blue-600">01 / DESIGN</span>
+            <h3 class="mt-2 font-display font-bold text-slate-900">Architecture First</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Clean, modular automation patterns across UI, API, database, and CI/CD built to last.</p>
           </div>
-          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
-            <h3 class="font-bold text-slate-900">Any Stack, Any Stage</h3>
+          <div class="reveal-on-scroll rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-sm">
+            <span class="font-mono text-[11px] font-bold text-emerald-600">02 / VERSATILITY</span>
+            <h3 class="mt-2 font-display font-bold text-slate-900">Any Stack, Any Stage</h3>
             <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Comfortable stepping into greenfield builds, existing frameworks, or fast-moving product teams.</p>
           </div>
-          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
-            <h3 class="font-bold text-slate-900">Transparent Execution</h3>
+          <div class="reveal-on-scroll rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-sm">
+            <span class="font-mono text-[11px] font-bold text-amber-700">03 / VISIBILITY</span>
+            <h3 class="mt-2 font-display font-bold text-slate-900">Transparent Execution</h3>
             <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Clear progress updates, clean commits, and dependable overlap hours for global teams.</p>
           </div>
-          <div class="reveal-on-scroll rounded-xl border border-slate-200 bg-slate-50/60 p-4 transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white">
-            <h3 class="font-bold text-slate-900">Scalable Support</h3>
-            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Start with hands-on senior QA delivery and expand support seamlessly as your product grows.</p>
+          <div class="reveal-on-scroll rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-sm">
+            <span class="font-mono text-[11px] font-bold text-indigo-600">04 / CAPACITY</span>
+            <h3 class="mt-2 font-display font-bold text-slate-900">Scalable Support</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Start with focused QA delivery and expand support seamlessly as your product grows.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Booking & Direct Contact Section -->
-    <section id="book-call" class="border-t border-slate-200 bg-blue-50/70 py-10 sm:py-12">
+    <section id="book-call" class="bg-gradient-to-r from-blue-50 via-indigo-50/60 to-blue-50 py-12 sm:py-14">
       <div class="reveal-on-scroll mx-auto max-w-4xl px-4 text-center sm:px-6">
-        <h2 class="text-2xl font-bold text-slate-900 sm:text-3xl">Let’s Solve Your QA &amp; Automation Needs</h2>
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">Get Started</span>
+        <h2 class="mt-1.5 font-display text-2xl font-bold text-slate-900 sm:text-3xl">Let’s Solve Your QA &amp; Automation Needs</h2>
         <p class="mx-auto mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
           Tell us what you need—framework creation, maintenance, dedicated QA, or hourly support—and we’ll set up a practical plan.
         </p>
-        <div class="mt-5 flex flex-wrap justify-center gap-3.5">
+        <div class="mt-6 flex flex-wrap justify-center gap-3.5">
           <button
             type="button"
             data-open-cal-modal
@@ -258,7 +498,7 @@
         <iframe
           id="cal-modal-iframe"
           data-src="https://cal.com/plato-it-chandan-maharana-platoit/15min?embed=true&theme=light"
-          title="Schedule a 15-Min QA Discovery Call with Chandan Maharana"
+          title="Schedule a 15-Min QA Discovery Call with PlatoIT"
           class="h-[600px] w-full border-0"
         ></iframe>
       </div>
@@ -294,7 +534,6 @@
       </div>
 
       <form id="direct-email-form" class="space-y-4 p-5">
-        <!-- Honeypot field to block automated spam bots -->
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
         <input type="hidden" name="form_source" value="PlatoIT Direct Message Modal" />
 
@@ -381,7 +620,7 @@
   </div>
 
   <!-- Footer: LinkedIn, X & Contact Details -->
-  <footer class="border-t border-slate-800 bg-slate-900 py-9 text-sm text-slate-300">
+  <footer class="border-t border-slate-800 bg-slate-900 py-10 text-sm text-slate-300">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <div class="grid gap-6 md:grid-cols-3">
         <div>
@@ -393,7 +632,7 @@
                 class="h-8 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
               />
             </span>
-            <span class="text-xl font-extrabold tracking-tight text-white">
+            <span class="font-display text-xl font-extrabold tracking-tight text-white">
               Plato<span class="text-blue-400">IT</span>
             </span>
           </a>
@@ -403,7 +642,7 @@
         </div>
 
         <div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Connect on Social</h3>
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Connect on Social</h3>
           <ul class="mt-2.5 space-y-2 text-sm">
             <li>
               <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-200 transition hover:translate-x-0.5 hover:text-blue-400">
@@ -421,7 +660,7 @@
         </div>
 
         <div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Contact Details</h3>
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Contact Details</h3>
           <ul class="mt-2.5 space-y-1.5 text-xs text-slate-300">
             <li>
               <span class="text-slate-400">Email:</span>
@@ -431,7 +670,7 @@
             </li>
             <li>
               <span class="text-slate-400">Phone / WhatsApp:</span>
-              <a href="tel:+919884006084" class="ml-1 text-slate-200 hover:underline">+91 98840 6084</a>
+              <a href="tel:+919884006084" class="ml-1 font-mono text-slate-200 hover:underline">+91 98840 06084</a>
             </li>
             <li>
               <span class="text-slate-400">Location &amp; Hours:</span>
@@ -441,7 +680,7 @@
         </div>
       </div>
 
-      <div class="mt-7 border-t border-slate-800 pt-4 text-center text-xs text-slate-500 sm:text-left">
+      <div class="mt-8 border-t border-slate-800 pt-5 text-center text-xs text-slate-500 sm:text-left">
         © 2026 PlatoIT. All rights reserved.
       </div>
     </div>
@@ -450,6 +689,86 @@
   <script>
     (function () {
       const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mnpdkvov';
+
+      // Hero Architecture Blueprint Switcher
+      const blueprints = {
+        hybrid: {
+          tag: 'Architecture Blueprint • End-to-End',
+          title: 'Browser Journeys + Service Contract Validation',
+          desc: 'Clean page/component abstractions paired with token/API setup so test data is seeded fast and assertions verify both UI state and backend responses.',
+          flow: [
+            '1. Auth & seed state via API context',
+            '2. Execute sharded UI/E2E test specs',
+            '3. Capture traces, screenshots & Allure report',
+          ],
+          m1: ['UI + API', 'Unified Suite'],
+          m2: ['Parallel', 'Sharded Runs'],
+          m3: ['Traces', 'Fast Triage'],
+        },
+        db: {
+          tag: 'Architecture Blueprint • Backend Integrity',
+          title: 'API Schema Assertions + Database State Checks',
+          desc: 'Automated service verification checking HTTP status, payload contracts, and relational DB rows/constraints before and after transactions.',
+          flow: [
+            '1. Trigger API request & payload schema check',
+            '2. Query database state & row integrity',
+            '3. Clean up synthetic records & publish logs',
+          ],
+          m1: ['Contracts', 'JSON / Schema'],
+          m2: ['SQL State', 'Row Verified'],
+          m3: ['Isolated', 'Clean Data'],
+        },
+        cicd: {
+          tag: 'Architecture Blueprint • Release Pipeline',
+          title: 'Automated CI Execution & Artifact Diagnostics',
+          desc: 'Scheduled and pull-request test runs wired into CI with retry policies, failure videos/traces, and actionable defect summaries.',
+          flow: [
+            '1. Trigger on PR / nightly release pipeline',
+            '2. Run smoke & regression across environments',
+            '3. Upload reports, logs & failure artifacts',
+          ],
+          m1: ['CI / CD', 'PR & Nightly'],
+          m2: ['Reports', 'Allure / HTML'],
+          m3: ['Triage', 'Actionable'],
+        },
+      };
+
+      const tabButtons = document.querySelectorAll('.blueprint-tab');
+      const bpTag = document.getElementById('blueprint-tag');
+      const bpTitle = document.getElementById('blueprint-title');
+      const bpDesc = document.getElementById('blueprint-desc');
+      const bpFlow = document.getElementById('blueprint-flow');
+      const m1Val = document.getElementById('metric-1-val');
+      const m1Lbl = document.getElementById('metric-1-lbl');
+      const m2Val = document.getElementById('metric-2-val');
+      const m2Lbl = document.getElementById('metric-2-lbl');
+      const m3Val = document.getElementById('metric-3-val');
+      const m3Lbl = document.getElementById('metric-3-lbl');
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.blueprintTab;
+          const data = blueprints[key];
+          if (!data) return;
+
+          tabButtons.forEach((t) => {
+            t.className = 'blueprint-tab border-b-2 border-transparent px-3 py-2.5 font-medium text-slate-400 transition hover:text-slate-200';
+          });
+          btn.className = 'blueprint-tab border-b-2 border-blue-500 bg-blue-500/10 px-3 py-2.5 font-semibold text-blue-300 transition';
+
+          bpTag.textContent = data.tag;
+          bpTitle.textContent = data.title;
+          bpDesc.textContent = data.desc;
+          bpFlow.innerHTML = data.flow.map((line) => `<div>${line}</div>`).join('');
+
+          m1Val.textContent = data.m1[0];
+          m1Lbl.textContent = data.m1[1];
+          m2Val.textContent = data.m2[0];
+          m2Lbl.textContent = data.m2[1];
+          m3Val.textContent = data.m3[0];
+          m3Lbl.textContent = data.m3[1];
+        });
+      });
 
       // 1. Cal.com Modal Logic
       const calModal = document.getElementById('cal-modal');
@@ -478,7 +797,7 @@
         if (event.target === calModal) closeCalModal();
       });
 
-      // 2. Email Popup Modal Logic (No DB -> Direct to Formspree / Email)
+      // 2. Email Popup Modal Logic
       const emailModal = document.getElementById('email-modal');
       const closeEmailBtn = document.getElementById('close-email-modal');
       const cancelEmailBtn = document.getElementById('cancel-email-btn');
@@ -550,7 +869,6 @@
         }
       });
 
-      // Close whichever modal is open on Esc
       document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') {
           if (!calModal.classList.contains('hidden')) closeCalModal();
