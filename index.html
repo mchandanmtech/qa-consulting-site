@@ -29,6 +29,8 @@
   <link rel="stylesheet" href="assets/css/custom.css" />
 </head>
 <body class="bg-slate-50/40 font-sans text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+  <!-- Sticky Top Utility Bar + Main Navigation -->
+<div class="sticky top-0 z-50">
   <!-- Top Utility Bar -->
   <div class="border-b border-slate-800 bg-slate-950 text-xs text-slate-300">
     <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6">
@@ -52,8 +54,8 @@
     </div>
   </div>
 
-  <!-- Top Navigation -->
-  <header class="sticky top-0 z-50 border-b border-slate-200/90 bg-white/95 backdrop-blur-md transition-shadow duration-200">
+  <!-- Main Header -->
+  <header class="border-b border-slate-200/90 bg-white/95 backdrop-blur-md transition-shadow duration-200">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
       <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
         <img
@@ -67,7 +69,7 @@
       </a>
 
       <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
-        <a href="index.html" class="font-semibold text-blue-600">Home</a>
+        <a href="index.html" class="transition hover:text-blue-600">Home</a>
         <a href="frameworks.html" class="transition hover:text-blue-600">Live Frameworks</a>
         <a href="join-qa.html" class="transition hover:text-blue-600">Join QA Network</a>
       </nav>
@@ -87,6 +89,7 @@
         </button>
       </div>
     </div>
+</div>
 
     <div id="mobile-menu" class="hidden border-t border-slate-200 bg-slate-50 px-4 py-3 md:hidden">
       <div class="flex flex-col space-y-2.5 text-sm font-medium text-slate-700">
@@ -546,7 +549,7 @@
       <div class="bg-white">
         <iframe
           id="cal-modal-iframe"
-          data-src="https://cal.com/plato-it-chandan-maharana-platoit/15min?embed=true&theme=light"
+          data-src="https://cal.com/contact-at-platoit/15min?embed=true&theme=light"
           title="Schedule a 15-Min QA Discovery Call with PlatoIT"
           class="h-[600px] w-full border-0"
         ></iframe>

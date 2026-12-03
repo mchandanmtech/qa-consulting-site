@@ -29,8 +29,34 @@
   <link rel="stylesheet" href="assets/css/custom.css" />
 </head>
 <body class="bg-slate-50/40 font-sans text-slate-800 antialiased">
-  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+  <!-- Sticky Top Utility Bar + Main Navigation -->
+<div class="sticky top-0 z-50">
+  <!-- Top Utility Bar -->
+  <div class="border-b border-slate-800 bg-slate-950 text-xs text-slate-300">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6">
+      <div class="flex items-center gap-2 font-mono text-[11px] text-slate-400">
+        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        <span>PLATOIT QA SUPPORT &amp; FREELANCE BENCH</span>
+        <span class="hidden text-slate-600 sm:inline">|</span>
+        <span class="hidden text-slate-400 sm:inline">UI • API • DATABASE • CI/CD</span>
+      </div>
+      <div class="flex items-center gap-4 text-[11px]">
+        <a href="join-qa.html" class="font-mono text-emerald-300 transition hover:text-emerald-200">
+          Hiring Freelance QAs →
+        </a>
+        <a href="mailto:contact@platoit.com" class="text-slate-300 transition hover:text-blue-400">
+          contact@platoit.com
+        </a>
+        <a href="tel:+919884006084" class="font-mono text-slate-300 transition hover:text-blue-400">
+          +91 98840 06084
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="border-b border-slate-200/90 bg-white/95 backdrop-blur-md transition-shadow duration-200">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
       <a href="index.html" class="group inline-flex items-center gap-2.5 select-none" aria-label="PlatoIT Home">
         <img
           src="images/PlatoITLogo.png"
@@ -42,23 +68,27 @@
         </span>
       </a>
 
-      <nav class="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
+      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
         <a href="index.html" class="transition hover:text-blue-600">Home</a>
-        <a href="frameworks.html" class="font-semibold text-blue-600">Live Frameworks</a>
+        <a href="frameworks.html" class="transition hover:text-blue-600">Live Frameworks</a>
         <a href="join-qa.html" class="transition hover:text-blue-600">Join QA Network</a>
       </nav>
 
       <div class="flex items-center gap-3">
-        <a href="index.html#book-call" class="rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700">
+        <a
+          href="index.html#book-call"
+          class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-blue-600/20 transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md"
+        >
           Start a Conversation
         </a>
-        <button id="mobile-menu-btn" type="button" class="rounded-lg border border-slate-300 p-2 text-slate-700 hover:bg-slate-100 md:hidden" aria-label="Toggle Menu">
+        <button id="mobile-menu-btn" type="button" class="rounded-lg border border-slate-300 p-2 text-slate-700 transition hover:bg-slate-100 md:hidden" aria-label="Toggle Menu">
           <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
       </div>
     </div>
+</div>
 
     <div id="mobile-menu" class="hidden border-t border-slate-200 bg-slate-50 px-4 py-4 md:hidden">
       <div class="flex flex-col space-y-3 text-sm font-medium text-slate-700">
