@@ -4,11 +4,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Join Vetted QA Network — PlatoIT</title>
+  <title>Join QA Network &amp; Hands-On QA Training — PlatoIT</title>
+  <meta
+    name="description"
+    content="Join the PlatoIT freelance QA &amp; SDET talent bench to work on client projects, or enroll as a fresher in focused 1-track hands-on QA automation training."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
   <link rel="stylesheet" href="assets/css/custom.css" />
 </head>
-<body class="bg-slate-50/60 text-slate-800 antialiased">
+<body class="bg-slate-50/60 font-sans text-slate-800 antialiased">
   <!-- Top Navigation -->
   <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
@@ -18,7 +38,7 @@
           alt="PlatoIT Logo"
           class="h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
         />
-        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+        <span class="font-display text-xl font-extrabold tracking-tight text-slate-900">
           Plato<span class="text-blue-600">IT</span>
         </span>
       </a>
@@ -54,22 +74,22 @@
     <!-- Hero Header -->
     <div class="flex flex-col justify-between gap-4 border-b border-slate-200 pb-8 lg:flex-row lg:items-end">
       <div class="max-w-2xl">
-        <span class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-blue-700">
+        <span class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3 py-1 font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">
           <span class="h-2 w-2 rounded-full bg-blue-600"></span>
-          Vetted SDET &amp; QA Talent Bench
+          Freelance QA Bench &amp; Career Launchpad
         </span>
-        <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-          Join the PlatoIT Freelance QA Bench
+        <h1 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          Work With PlatoIT — Or Train in One Core QA Stack
         </h1>
         <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
-          Register your core testing stack and weekly availability below. When client framework builds, maintenance sprints, or dedicated QA engagements match your profile, we connect directly.
+          Already ready to deliver? Apply directly to our freelance QA &amp; SDET bench below. Starting out as a fresher or switching careers? Pick one focused technology track for live practical training aligned with what we hire.
         </p>
       </div>
 
       <!-- Profile Completion Indicator -->
       <div class="w-full rounded-xl border border-slate-200 bg-white p-4 shadow-xs lg:w-72">
-        <div class="flex items-center justify-between text-xs font-semibold">
-          <span class="text-slate-600">Profile Readiness</span>
+        <div class="flex items-center justify-between font-mono text-xs font-semibold">
+          <span class="text-slate-600">Bench Profile Readiness</span>
           <span id="progress-percent" class="text-blue-600">20%</span>
         </div>
         <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">
@@ -79,22 +99,92 @@
       </div>
     </div>
 
-    <div class="mt-8 grid gap-8 lg:grid-cols-12 lg:items-start">
+    <!-- Two-Path Choice Banner: Work vs. Fresher Training -->
+    <section aria-label="Choose Your Path" class="mt-7 grid gap-4 md:grid-cols-2">
+      <!-- Path 1: Join to Work -->
+      <div class="flex flex-col justify-between rounded-2xl border-2 border-blue-600 bg-white p-5 shadow-xs sm:p-6">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-full bg-blue-50 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-blue-700">
+              Path 01 • Experienced &amp; Job-Ready
+            </span>
+            <span class="font-mono text-[11px] font-semibold text-emerald-600">Direct Work Bench</span>
+          </div>
+          <h2 class="mt-3 font-display text-lg font-bold text-slate-900">
+            Join the Freelance QA Network to Work
+          </h2>
+          <p class="mt-1.5 text-xs leading-relaxed text-slate-600 sm:text-sm">
+            For experienced QA/SDET engineers or skilled freshers with working GitHub/project proof who want part-time or sprint-based client engagements.
+          </p>
+        </div>
+        <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3.5">
+          <span class="font-mono text-[11px] text-slate-500">10–15 hrs/wk • 20+ hrs/wk • Weekends</span>
+          <a href="#bench-application" class="text-xs font-bold text-blue-600 hover:underline">
+            Fill Bench Form Below ↓
+          </a>
+        </div>
+      </div>
+
+      <!-- Path 2: Fresher Training Popup Trigger -->
+      <div class="flex flex-col justify-between rounded-2xl border border-emerald-200 bg-gradient-to-br from-slate-900 to-slate-950 p-5 text-white shadow-sm sm:p-6">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+              Path 02 • Freshers &amp; Switchers
+            </span>
+            <span class="font-mono text-[11px] text-slate-300">1 Focused Track</span>
+          </div>
+          <h2 class="mt-3 font-display text-lg font-bold text-white">
+            Need Training First? Join a Practical QA Track
+          </h2>
+          <p class="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            Choose <strong class="font-semibold text-white">one specialized stack</strong> we actively hire for, learn real framework &amp; CI workflows with transparent duration, hours, and fees, and qualify for future PlatoIT bench projects.
+          </p>
+        </div>
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 pt-3.5">
+          <span class="font-mono text-[11px] text-slate-400">Live Mentorship • Real GitHub Project</span>
+          <button
+            type="button"
+            data-open-training-modal
+            class="rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 shadow-sm transition hover:-translate-y-0.5 hover:bg-emerald-400"
+          >
+            View Courses, Duration &amp; Pricing →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Form Section: Join QA Bench to Work -->
+    <div id="bench-application" class="mt-8 grid gap-8 scroll-mt-24 lg:grid-cols-12 lg:items-start">
       <!-- Left: Modern Interactive Application Form -->
       <div class="lg:col-span-7">
         <form id="qa-register-form" class="space-y-7 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8" novalidate>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
-          <input type="hidden" name="form_source" value="PlatoIT QA Bench Registration" />
+          <input type="hidden" name="form_source" value="PlatoIT QA Bench Registration (Work)" />
           <input type="hidden" id="qa-stack-input" name="primary_stack" value="" />
           <input type="hidden" id="qa-availability-input" name="weekly_availability" value="10-15 hrs/week" />
+
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+            <div>
+              <h2 class="font-display text-lg font-bold text-slate-900">Freelance QA Bench Application</h2>
+              <p class="text-xs text-slate-500">Experienced or job-ready fresher? Register to get matched with client work.</p>
+            </div>
+            <button
+              type="button"
+              data-open-training-modal
+              class="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-1.5 font-mono text-[11px] font-semibold text-emerald-800 transition hover:bg-emerald-100"
+            >
+              Fresher needing training? Click here ↗
+            </button>
+          </div>
 
           <!-- Step 1: Visual Stack Selector Cards -->
           <div>
             <div class="flex items-center justify-between">
-              <label class="text-xs font-bold uppercase tracking-wider text-slate-700">
+              <label class="font-mono text-xs font-bold uppercase tracking-wider text-slate-700">
                 1. Choose Your Primary Testing Stack *
               </label>
-              <span class="text-[11px] font-medium text-slate-400">Tap one</span>
+              <span class="font-mono text-[11px] font-medium text-slate-400">Tap one</span>
             </div>
 
             <div id="stack-grid" class="mt-3 grid gap-2.5 sm:grid-cols-2">
@@ -175,10 +265,10 @@
           <!-- Step 2: Experience Slider + Quick Range Chips (0–20 Years) -->
           <div class="border-t border-slate-100 pt-6">
             <div class="flex items-center justify-between">
-              <label for="qa-exp-range" class="text-xs font-bold uppercase tracking-wider text-slate-700">
+              <label for="qa-exp-range" class="font-mono text-xs font-bold uppercase tracking-wider text-slate-700">
                 2. Years of QA Experience *
               </label>
-              <span id="exp-badge" class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-700">
+              <span id="exp-badge" class="rounded-md bg-blue-50 px-2.5 py-1 font-mono text-xs font-bold text-blue-700">
                 5 Years
               </span>
             </div>
@@ -199,16 +289,16 @@
                 data-min="0"
                 data-max="2"
                 data-set="0"
-                class="exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
+                class="exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
               >
-                0–2 yrs
+                0–2 yrs (Fresher / Jr)
               </button>
               <button
                 type="button"
                 data-min="3"
                 data-max="5"
                 data-set="4"
-                class="exp-chip rounded-full border-2 border-blue-600 bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 transition"
+                class="exp-chip rounded-full border-2 border-blue-600 bg-blue-50 px-3 py-1 font-mono text-xs font-semibold text-blue-700 transition"
               >
                 3–5 yrs
               </button>
@@ -217,7 +307,7 @@
                 data-min="6"
                 data-max="9"
                 data-set="7"
-                class="exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
+                class="exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
               >
                 6–9 yrs
               </button>
@@ -226,7 +316,7 @@
                 data-min="10"
                 data-max="20"
                 data-set="12"
-                class="exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
+                class="exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
               >
                 10+ yrs
               </button>
@@ -235,7 +325,7 @@
 
           <!-- Step 3: Weekly Availability Toggle Pills -->
           <div class="border-t border-slate-100 pt-6">
-            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-slate-700">
               3. Weekly Freelance Bandwidth *
             </label>
             <div class="mt-3 grid gap-2.5 sm:grid-cols-3">
@@ -244,7 +334,7 @@
                 data-avail="10-15 hrs/week"
                 class="avail-card rounded-xl border-2 border-blue-600 bg-blue-50/60 p-3 text-left transition"
               >
-                <div class="text-xs font-bold text-slate-900">10–15 hrs / wk</div>
+                <div class="font-mono text-xs font-bold text-slate-900">10–15 hrs / wk</div>
                 <div class="mt-0.5 text-[11px] text-slate-500">Part-time sprint support</div>
               </button>
               <button
@@ -252,7 +342,7 @@
                 data-avail="20+ hrs/week"
                 class="avail-card rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white"
               >
-                <div class="text-xs font-bold text-slate-900">20+ hrs / wk</div>
+                <div class="font-mono text-xs font-bold text-slate-900">20+ hrs / wk</div>
                 <div class="mt-0.5 text-[11px] text-slate-500">Dedicated part-time</div>
               </button>
               <button
@@ -260,7 +350,7 @@
                 data-avail="Weekends Only"
                 class="avail-card rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white"
               >
-                <div class="text-xs font-bold text-slate-900">Weekends Only</div>
+                <div class="font-mono text-xs font-bold text-slate-900">Weekends Only</div>
                 <div class="mt-0.5 text-[11px] text-slate-500">Audits &amp; framework builds</div>
               </button>
             </div>
@@ -268,7 +358,7 @@
 
           <!-- Step 4: Contact & Proof Links -->
           <div class="space-y-4 border-t border-slate-100 pt-6">
-            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-slate-700">
               4. Your Details &amp; Proof of Work *
             </label>
 
@@ -338,35 +428,35 @@
         </form>
       </div>
 
-      <!-- Right: Live Candidate Summary Card + Process -->
+      <!-- Right: Live Candidate Summary Card + Fresher Training Callout -->
       <aside class="space-y-5 lg:sticky lg:top-24 lg:col-span-5">
         <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
           <div class="border-b border-slate-100 bg-slate-900 px-6 py-4 text-white">
             <div class="flex items-center justify-between">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-blue-400">Live Bench Card Preview</span>
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-300">
+              <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-blue-400">Live Bench Card Preview</span>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-emerald-300">
                 <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> Ready to Route
               </span>
             </div>
-            <h2 id="preview-name" class="mt-2 text-lg font-bold text-white">Your Name Here</h2>
-            <p id="preview-email" class="text-xs text-slate-400">your.email@example.com</p>
+            <h2 id="preview-name" class="mt-2 font-display text-lg font-bold text-white">Your Name Here</h2>
+            <p id="preview-email" class="font-mono text-xs text-slate-400">your.email@example.com</p>
           </div>
 
           <div class="space-y-4 p-6">
             <div class="grid grid-cols-2 gap-3">
               <div class="rounded-xl border border-slate-100 bg-slate-50 p-3">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Experience</span>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">Experience</span>
                 <p id="preview-exp" class="mt-0.5 text-sm font-bold text-slate-900">5 Years QA</p>
               </div>
               <div class="rounded-xl border border-slate-100 bg-slate-50 p-3">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Availability</span>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">Availability</span>
                 <p id="preview-avail" class="mt-0.5 text-sm font-bold text-slate-900">10-15 hrs/week</p>
               </div>
             </div>
 
             <div class="rounded-xl border border-blue-100 bg-blue-50/60 p-4">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-blue-700">Selected Stack &amp; Engagement Fit</span>
-              <h3 id="stack-preview-title" class="mt-1 text-sm font-bold text-slate-900">No stack selected yet</h3>
+              <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-blue-700">Selected Stack &amp; Engagement Fit</span>
+              <h3 id="stack-preview-title" class="mt-1 font-display text-sm font-bold text-slate-900">No stack selected yet</h3>
               <p id="stack-preview-desc" class="mt-1 text-xs leading-relaxed text-slate-600">
                 Tap any stack card on the left to preview the types of client deliverables and test suites matched to your profile.
               </p>
@@ -374,8 +464,29 @@
           </div>
         </div>
 
+        <!-- Fresher Training Quick Card -->
+        <div class="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 shadow-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-emerald-800">Fresher Training Program</span>
+            <span class="rounded bg-emerald-600 px-2 py-0.5 font-mono text-[10px] font-bold text-white">1-Track Focus</span>
+          </div>
+          <h3 class="mt-2 font-display text-base font-bold text-slate-900">
+            Learn the Exact Stack We Hire For
+          </h3>
+          <p class="mt-1.5 text-xs leading-relaxed text-slate-700">
+            Select <strong class="font-semibold">only one</strong> technology track (Java + Selenium, Playwright, Python + Pytest, API + SQL, Appium, or Performance/Functional QA). See exact course duration, weekly training hours, and fees before enrolling.
+          </p>
+          <button
+            type="button"
+            data-open-training-modal
+            class="mt-4 w-full rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-blue-600"
+          >
+            Open Training Tracks &amp; Enroll Popup →
+          </button>
+        </div>
+
         <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
-          <h3 class="text-sm font-bold text-slate-900">Direct &amp; Private Routing</h3>
+          <h3 class="font-display text-sm font-bold text-slate-900">Direct &amp; Private Routing</h3>
           <ul class="mt-3 space-y-2.5 text-xs leading-relaxed text-slate-600">
             <li class="flex items-start gap-2">
               <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
@@ -383,13 +494,273 @@
             </li>
             <li class="flex items-start gap-2">
               <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500"></span>
-              <span>We match specialists to active client sprints and framework builds aligned with your stack and weekly hours.</span>
+              <span>Top performers in our fresher training tracks get priority evaluation for the PlatoIT freelance QA bench.</span>
             </li>
           </ul>
         </div>
       </aside>
     </div>
   </main>
+
+  <!-- Fresher QA Training Enrollment Popup Modal -->
+  <div
+    id="training-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto bg-slate-900/70 p-4 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="training-modal-title"
+  >
+    <div class="relative my-8 w-full max-w-3xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between border-b border-slate-200 bg-slate-950 px-5 py-4 text-white sm:px-6">
+        <div>
+          <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-emerald-400">
+            Fresher Training &amp; Mentorship • Single-Track Specialization
+          </span>
+          <h2 id="training-modal-title" class="mt-0.5 font-display text-lg font-bold text-white">
+            Choose 1 QA Technology Track to Enroll
+          </h2>
+        </div>
+        <button
+          id="close-training-modal"
+          type="button"
+          class="rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:bg-slate-700"
+          aria-label="Close training popup"
+        >
+          ✕ Close
+        </button>
+      </div>
+
+      <form id="training-enroll-form" class="max-h-[82vh] space-y-6 overflow-y-auto p-5 sm:p-6" novalidate>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+        <input type="hidden" name="form_source" value="PlatoIT Fresher QA Training Enrollment" />
+        <input type="hidden" id="train-track-input" name="selected_training_track" value="Java + Selenium" />
+        <input type="hidden" id="train-duration-input" name="training_duration" value="" />
+        <input type="hidden" id="train-hours-input" name="training_schedule" value="" />
+        <input type="hidden" id="train-price-input" name="training_fee" value="" />
+
+        <!-- Step 1: Select ONE Track -->
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="font-mono text-xs font-bold uppercase tracking-wider text-slate-700">
+              1. Select One Technology Area *
+            </label>
+            <span class="rounded bg-amber-50 px-2 py-0.5 font-mono text-[11px] font-semibold text-amber-800">
+              Only 1 track per enrollment for deep mastery
+            </span>
+          </div>
+
+          <div id="training-track-grid" class="mt-3 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            <button
+              type="button"
+              data-train-track="Java + Selenium"
+              class="train-track-btn rounded-xl border-2 border-blue-600 bg-blue-50/70 p-3 text-left transition"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-slate-900">Java + Selenium</span>
+                <span class="font-mono text-[10px] font-bold text-blue-700">6 Wks</span>
+              </div>
+              <div class="mt-1 font-mono text-xs font-extrabold text-slate-900">₹7,999</div>
+              <div class="mt-0.5 text-[11px] text-slate-500">4 hrs/wk • UI + RestAssured</div>
+            </button>
+
+            <button
+              type="button"
+              data-train-track="Playwright (TS/JS)"
+              class="train-track-btn rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-slate-900">Playwright (TS/JS)</span>
+                <span class="font-mono text-[10px] font-bold text-emerald-700">6 Wks</span>
+              </div>
+              <div class="mt-1 font-mono text-xs font-extrabold text-slate-900">₹8,499</div>
+              <div class="mt-0.5 text-[11px] text-slate-500">4 hrs/wk • E2E + API + CI</div>
+            </button>
+
+            <button
+              type="button"
+              data-train-track="Python + Pytest"
+              class="train-track-btn rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-slate-900">Python + Pytest</span>
+                <span class="font-mono text-[10px] font-bold text-blue-700">6 Wks</span>
+              </div>
+              <div class="mt-1 font-mono text-xs font-extrabold text-slate-900">₹7,499</div>
+              <div class="mt-0.5 text-[11px] text-slate-500">4 hrs/wk • Fixtures + API</div>
+            </button>
+
+            <button
+              type="button"
+              data-train-track="API & Database Testing"
+              class="train-track-btn rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-slate-900">API &amp; Database QA</span>
+                <span class="font-mono text-[10px] font-bold text-emerald-700">4 Wks</span>
+              </div>
+              <div class="mt-1 font-mono text-xs font-extrabold text-slate-900">₹5,999</div>
+              <div class="mt-0.5 text-[11px] text-slate-500">4 hrs/wk • REST + SQL Checks</div>
+            </button>
+
+            <button
+              type="button"
+              data-train-track="Mobile (Appium)"
+              class="train-track-btn rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-slate-900">Mobile (Appium)</span>
+                <span class="font-mono text-[10px] font-bold text-amber-700">5 Wks</span>
+              </div>
+              <div class="mt-1 font-mono text-xs font-extrabold text-slate-900">₹7,999</div>
+              <div class="mt-0.5 text-[11px] text-slate-500">4 hrs/wk • Android &amp; iOS</div>
+            </button>
+
+            <button
+              type="button"
+              data-train-track="Performance & Functional QA"
+              class="train-track-btn rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-slate-900">Performance &amp; Functional</span>
+                <span class="font-mono text-[10px] font-bold text-indigo-700">4 Wks</span>
+              </div>
+              <div class="mt-1 font-mono text-xs font-extrabold text-slate-900">₹5,499</div>
+              <div class="mt-0.5 text-[11px] text-slate-500">4 hrs/wk • JMeter + Release QA</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Track Breakdown Card (Duration, Hours Provided, Price, Syllabus) -->
+        <div class="rounded-2xl border border-blue-200 bg-slate-50 p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3">
+            <div>
+              <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-blue-600">Selected Course Details</span>
+              <h3 id="modal-track-title" class="font-display text-base font-bold text-slate-900">
+                Java + Selenium Automation Track
+              </h3>
+            </div>
+            <span id="modal-track-price" class="rounded-lg bg-blue-600 px-3 py-1 font-mono text-sm font-extrabold text-white">
+              ₹7,999
+            </span>
+          </div>
+
+          <div class="mt-3 grid gap-2.5 sm:grid-cols-3">
+            <div class="rounded-xl border border-slate-200 bg-white p-3">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">Time Period</span>
+              <p id="modal-track-duration" class="mt-0.5 font-mono text-xs font-bold text-slate-900">6 Weeks Total</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-white p-3">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">Training Provided</span>
+              <p id="modal-track-hours" class="mt-0.5 font-mono text-xs font-bold text-slate-900">4 Hrs / Week (24 Hrs Live)</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-white p-3">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">Outcome</span>
+              <p class="mt-0.5 font-mono text-xs font-bold text-emerald-700">1 GitHub Repo + Bench Review</p>
+            </div>
+          </div>
+
+          <p id="modal-track-syllabus" class="mt-3 text-xs leading-relaxed text-slate-600">
+            Covers Core Java for QA, Selenium 4 Page Object Model, TestNG/JUnit assertions, RestAssured API basics, Git/GitHub workflow, and building 1 end-to-end capstone framework ready for bench evaluation.
+          </p>
+        </div>
+
+        <!-- Step 2: Fresher Details -->
+        <div class="space-y-4">
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-slate-700">
+            2. Your Contact Details *
+          </label>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="train-name" class="block text-xs font-medium text-slate-600">Full Name *</label>
+              <input
+                id="train-name"
+                name="full_name"
+                type="text"
+                maxlength="120"
+                required
+                placeholder="Your full name"
+                class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+              />
+            </div>
+
+            <div>
+              <label for="train-email" class="block text-xs font-medium text-slate-600">Email Address *</label>
+              <input
+                id="train-email"
+                name="email"
+                type="email"
+                maxlength="180"
+                required
+                placeholder="you@example.com"
+                class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+              />
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="train-phone" class="block text-xs font-medium text-slate-600">Phone / WhatsApp Number *</label>
+              <input
+                id="train-phone"
+                name="phone"
+                type="tel"
+                maxlength="30"
+                required
+                placeholder="+91 98XXXXXXXX"
+                class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+              />
+            </div>
+
+            <div>
+              <label for="train-batch" class="block text-xs font-medium text-slate-600">Preferred Batch Timing *</label>
+              <select
+                id="train-batch"
+                name="preferred_batch"
+                class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+              >
+                <option value="Weekend Batch (Sat–Sun, 2 hrs/day)">Weekend Batch (Sat–Sun, 2 hrs/day)</option>
+                <option value="Weekday Evening Batch (IST)">Weekday Evening Batch (IST)</option>
+                <option value="Flexible / Any Upcoming Batch">Flexible / Any Upcoming Batch</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="train-background" class="block text-xs font-medium text-slate-600">Current Background / Graduation Year (Optional)</label>
+            <input
+              id="train-background"
+              name="background"
+              type="text"
+              maxlength="240"
+              placeholder="e.g., 2025 B.Tech CSE fresher, or Manual QA switching to Automation"
+              class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+            />
+          </div>
+        </div>
+
+        <div id="train-form-status" role="status" class="hidden rounded-xl p-3.5 text-xs font-medium"></div>
+
+        <div class="flex flex-wrap items-center justify-end gap-3 border-t border-slate-100 pt-4">
+          <button
+            type="button"
+            id="cancel-training-btn"
+            class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            id="train-submit-btn"
+            class="rounded-xl bg-blue-600 px-5 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-blue-700"
+          >
+            Request Training Seat →
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <!-- Footer -->
   <footer class="border-t border-slate-800 bg-slate-900 py-12 text-sm text-slate-300">
@@ -404,27 +775,33 @@
                 class="h-8 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
               />
             </span>
-            <span class="text-xl font-extrabold tracking-tight text-white">
+            <span class="font-display text-xl font-extrabold tracking-tight text-white">
               Plato<span class="text-blue-400">IT</span>
             </span>
           </a>
           <p class="mt-3 text-xs leading-relaxed text-slate-400">
-            QA framework creation, framework maintenance, dedicated QA freelancing, and flexible hourly engineering support.
+            QA framework creation, framework maintenance, dedicated QA support, hourly engineering help, and freelance QA opportunities.
           </p>
         </div>
 
         <div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Connect on Social</h3>
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Connect on Social</h3>
           <ul class="mt-3 space-y-2.5 text-sm">
             <li>
-              <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
+              <a href="https://www.linkedin.com/in/plato-it-0b8525453/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
                 <span>LinkedIn</span>
                 <span class="text-xs text-slate-400">↗</span>
               </a>
             </li>
             <li>
-              <a href="https://x.com/your-x-handle" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
-                <span>X (Twitter)</span>
+              <a href="https://x.com/platoitsupport" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
+                <span>X (@platoitsupport)</span>
+                <span class="text-xs text-slate-400">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/channel/UCoccp-I-v0Mn2buOOhcqwBA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-200 transition hover:text-blue-400">
+                <span>YouTube</span>
                 <span class="text-xs text-slate-400">↗</span>
               </a>
             </li>
@@ -432,7 +809,7 @@
         </div>
 
         <div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Contact Details</h3>
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Contact Details</h3>
           <ul class="mt-3 space-y-2 text-xs text-slate-300">
             <li>
               <span class="text-slate-400">Email:</span>
@@ -440,7 +817,7 @@
             </li>
             <li>
               <span class="text-slate-400">Phone / WhatsApp:</span>
-              <a href="tel:+919884006084" class="ml-1 text-slate-200 hover:underline">+91 98840 06084</a>
+              <a href="tel:+919884006084" class="ml-1 font-mono text-slate-200 hover:underline">+91 98840 06084</a>
             </li>
             <li>
               <span class="text-slate-400">Location &amp; Hours:</span>
@@ -450,9 +827,9 @@
         </div>
       </div>
 
-      <div class="mt-10 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:text-left">
-        © 2026 PlatoIT. All rights reserved.
-      </div>
+      <span class="font-display text-xl font-extrabold tracking-tight text-white">
+              Plato<span class="text-blue-400">IT</span><sup class="ml-0.5 text-[10px] font-semibold text-slate-400">TM</sup>
+            </span>
     </div>
   </footer>
 
@@ -460,6 +837,176 @@
     (function () {
       const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mnpdkvov';
 
+      // =========================================================
+      // 1. FRESHER TRAINING TRACKS DATA (Edit durations, hours & prices here)
+      // =========================================================
+      const trainingTracks = {
+        'Java + Selenium': {
+          title: 'Java + Selenium Automation Track',
+          duration: '6 Weeks Total',
+          hours: '4 Hrs / Week (24 Hrs Live)',
+          price: '₹7,999',
+          syllabus: 'Covers Core Java for QA, Selenium 4 Page Object Model, TestNG/JUnit assertions, RestAssured API basics, Git/GitHub workflow, and building 1 end-to-end capstone framework ready for bench evaluation.'
+        },
+        'Playwright (TS/JS)': {
+          title: 'Playwright (TypeScript / JS) Track',
+          duration: '6 Weeks Total',
+          hours: '4 Hrs / Week (24 Hrs Live)',
+          price: '₹8,499',
+          syllabus: 'Covers TypeScript essentials, Playwright locators & auto-waiting, APIRequestContext setup, Trace Viewer debugging, GitHub Actions CI, and 1 complete UI + API GitHub portfolio project.'
+        },
+        'Python + Pytest': {
+          title: 'Python + Pytest Automation Track',
+          duration: '6 Weeks Total',
+          hours: '4 Hrs / Week (24 Hrs Live)',
+          price: '₹7,499',
+          syllabus: 'Covers Python for QA, Pytest fixtures & parametrization, Playwright/Requests automation, Allure reporting, Git workflow, and 1 modular automation repository.'
+        },
+        'API & Database Testing': {
+          title: 'API & Database Validation Track',
+          duration: '4 Weeks Total',
+          hours: '4 Hrs / Week (16 Hrs Live)',
+          price: '₹5,999',
+          syllabus: 'Covers REST HTTP fundamentals, Postman & automated API contract/schema checks, PostgreSQL/SQL query validation, Docker basics, and 1 API + DB verification suite.'
+        },
+        'Mobile (Appium)': {
+          title: 'Mobile Automation (Appium) Track',
+          duration: '5 Weeks Total',
+          hours: '4 Hrs / Week (20 Hrs Live)',
+          price: '₹7,999',
+          syllabus: 'Covers Appium 2 setup, Android/iOS locator strategies, emulator & real-device execution, Page Object structure, and 1 mobile regression framework on GitHub.'
+        },
+        'Performance & Functional QA': {
+          title: 'Performance & Functional QA Track',
+          duration: '4 Weeks Total',
+          hours: '4 Hrs / Week (16 Hrs Live)',
+          price: '₹5,499',
+          syllabus: 'Covers real-world test design, bug triage, release sign-off checklists, JMeter load scripting, bottleneck reporting, and a documented QA portfolio.'
+        }
+      };
+
+      const trainingModal = document.getElementById('training-modal');
+      const closeTrainingBtn = document.getElementById('close-training-modal');
+      const cancelTrainingBtn = document.getElementById('cancel-training-btn');
+      const openTrainingTriggers = document.querySelectorAll('[data-open-training-modal]');
+
+      const trainTrackBtns = document.querySelectorAll('.train-track-btn');
+      const trainTrackInput = document.getElementById('train-track-input');
+      const trainDurationInput = document.getElementById('train-duration-input');
+      const trainHoursInput = document.getElementById('train-hours-input');
+      const trainPriceInput = document.getElementById('train-price-input');
+
+      const modalTrackTitle = document.getElementById('modal-track-title');
+      const modalTrackPrice = document.getElementById('modal-track-price');
+      const modalTrackDuration = document.getElementById('modal-track-duration');
+      const modalTrackHours = document.getElementById('modal-track-hours');
+      const modalTrackSyllabus = document.getElementById('modal-track-syllabus');
+
+      function selectTrainingTrack(trackKey) {
+        const info = trainingTracks[trackKey];
+        if (!info) return;
+
+        trainTrackInput.value = trackKey;
+        trainDurationInput.value = info.duration;
+        trainHoursInput.value = info.hours;
+        trainPriceInput.value = info.price;
+
+        modalTrackTitle.textContent = info.title;
+        modalTrackPrice.textContent = info.price;
+        modalTrackDuration.textContent = info.duration;
+        modalTrackHours.textContent = info.hours;
+        modalTrackSyllabus.textContent = info.syllabus;
+
+        trainTrackBtns.forEach((btn) => {
+          const active = btn.dataset.trainTrack === trackKey;
+          btn.className = active
+            ? 'train-track-btn rounded-xl border-2 border-blue-600 bg-blue-50/70 p-3 text-left transition'
+            : 'train-track-btn rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-blue-300 hover:bg-white';
+        });
+      }
+
+      trainTrackBtns.forEach((btn) => {
+        btn.addEventListener('click', () => selectTrainingTrack(btn.dataset.trainTrack));
+      });
+      selectTrainingTrack('Java + Selenium');
+
+      function openTrainingModal() {
+        trainFormStatus.classList.add('hidden');
+        trainingModal.classList.remove('hidden');
+        trainingModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeTrainingModal() {
+        trainingModal.classList.add('hidden');
+        trainingModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      openTrainingTriggers.forEach((btn) => btn.addEventListener('click', openTrainingModal));
+      closeTrainingBtn.addEventListener('click', closeTrainingModal);
+      cancelTrainingBtn.addEventListener('click', closeTrainingModal);
+      trainingModal.addEventListener('click', (event) => {
+        if (event.target === trainingModal) closeTrainingModal();
+      });
+
+      const trainForm = document.getElementById('training-enroll-form');
+      const trainFormStatus = document.getElementById('train-form-status');
+      const trainSubmitBtn = document.getElementById('train-submit-btn');
+
+      trainForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const formData = new FormData(trainForm);
+        if (formData.get('_gotcha')) return;
+
+        const nameVal = String(formData.get('full_name') || '').trim();
+        const emailVal = String(formData.get('email') || '').trim();
+        const phoneVal = String(formData.get('phone') || '').trim();
+
+        if (!nameVal || !emailVal.includes('@') || phoneVal.length < 7) {
+          trainFormStatus.textContent = 'Please enter your full name, valid email address, and phone/WhatsApp number.';
+          trainFormStatus.className = 'rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-xs font-medium text-amber-800';
+          return;
+        }
+
+        trainSubmitBtn.disabled = true;
+        trainSubmitBtn.textContent = 'Submitting Request...';
+        trainFormStatus.classList.add('hidden');
+
+        try {
+          const response = await fetch(FORMSPREE_ENDPOINT, {
+            method: 'POST',
+            body: formData,
+            headers: { Accept: 'application/json' },
+          });
+
+          if (response.ok) {
+            trainFormStatus.textContent = 'Training enrollment request sent to contact@platoit.com! We will share the upcoming batch schedule and syllabus on email/WhatsApp.';
+            trainFormStatus.className = 'rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-xs font-medium text-emerald-800';
+            trainForm.reset();
+            selectTrainingTrack('Java + Selenium');
+            setTimeout(closeTrainingModal, 1800);
+          } else {
+            throw new Error('Submission failed');
+          }
+        } catch (err) {
+          trainFormStatus.textContent = 'Could not submit right now. Please try again or email contact@platoit.com directly.';
+          trainFormStatus.className = 'rounded-xl border border-red-200 bg-red-50 p-3.5 text-xs font-medium text-red-700';
+        } finally {
+          trainSubmitBtn.disabled = false;
+          trainSubmitBtn.textContent = 'Request Training Seat →';
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !trainingModal.classList.contains('hidden')) {
+          closeTrainingModal();
+        }
+      });
+
+      // =========================================================
+      // 2. FREELANCE QA BENCH APPLICATION (WORK)
+      // =========================================================
       const stackDetails = {
         'Java + Selenium': {
           title: 'Java + Selenium Automation',
@@ -552,7 +1099,7 @@
       const expChips = document.querySelectorAll('.exp-chip');
 
       function formatExperienceLabel(yearsNum) {
-        if (yearsNum === 0) return '0 Years';
+        if (yearsNum === 0) return '0 Years (Fresher)';
         if (yearsNum === 1) return '1 Year';
         if (yearsNum >= 20) return '20+ Years';
         return yearsNum + ' Years';
@@ -564,7 +1111,7 @@
 
         const label = formatExperienceLabel(yearsNum);
         expBadge.textContent = label;
-        previewExp.textContent = label + ' QA';
+        previewExp.textContent = yearsNum === 0 ? 'Fresher (0 Yrs)' : label + ' QA';
 
         expChips.forEach((chip) => {
           const min = Number(chip.dataset.min);
@@ -572,9 +1119,9 @@
           const isMatch = yearsNum >= min && yearsNum <= max;
 
           if (isMatch) {
-            chip.className = 'exp-chip rounded-full border-2 border-blue-600 bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 shadow-2xs transition';
+            chip.className = 'exp-chip rounded-full border-2 border-blue-600 bg-blue-50 px-3 py-1 font-mono text-xs font-semibold text-blue-700 shadow-2xs transition';
           } else {
-            chip.className = 'exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700';
+            chip.className = 'exp-chip rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-xs font-medium text-slate-600 transition hover:border-blue-300 hover:text-blue-700';
           }
         });
       }
