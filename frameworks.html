@@ -147,15 +147,16 @@
           </div>
           <h2 class="mt-3.5 font-display text-lg font-bold text-slate-900">Java Web + API Hybrid Suite</h2>
           <p class="mt-2 text-xs leading-relaxed text-slate-600">
-            Maven framework combining Selenium 4 Page Object Model, ThreadLocal parallel drivers, RestAssured API setup, Allure reports, and GitHub Actions CI.
+            Maven framework combining Selenium 4 Page Object Model, thread-scoped browser drivers, RestAssured API setup, Allure reports, and a Jenkins pipeline.
           </p>
           <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px] font-medium text-slate-600">
             <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5">POM + RestAssured</span>
             <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5">Allure + CI</span>
           </div>
         </div>
-        <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4 text-xs font-semibold">
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-t border-slate-100 pt-4 text-xs font-semibold">
+          <a href="https://github.com/platoitsupport/java-selenium-api-ui-fw" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repo ↗</a>
+          <button type="button" data-open-allure-report aria-haspopup="dialog" aria-controls="allure-report-dialog" class="text-blue-600 hover:underline">Allure Report Preview</button>
           <a href="index.html#book-call" class="text-slate-600 hover:text-slate-900 hover:underline">Request Custom Build ▸</a>
         </div>
       </article>
@@ -277,6 +278,34 @@
     </div>
   </main>
 
+  <dialog
+    id="allure-report-dialog"
+    aria-labelledby="allure-report-title"
+    class="max-h-[90vh] w-11/12 max-w-6xl overflow-hidden rounded-2xl border-0 bg-white p-0 shadow-2xl backdrop:bg-slate-900/70"
+  >
+    <div class="flex items-center justify-between gap-4 border-b border-slate-200 bg-slate-50 px-4 py-3 sm:px-5">
+      <h2 id="allure-report-title" class="font-display text-sm font-bold text-slate-900 sm:text-base">
+        Java UI + API Framework — Allure Report Preview
+      </h2>
+      <form method="dialog">
+        <button
+          type="submit"
+          class="shrink-0 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100"
+          aria-label="Close Allure report preview"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div class="max-h-[calc(90vh-4rem)] overflow-auto p-2 sm:p-4">
+      <img
+        src="images/java_selenium_ui_api_allure_report.png"
+        alt="Allure report showing four passed UI and API test scenarios"
+        class="mx-auto h-auto max-h-[75vh] w-full object-contain"
+      />
+    </div>
+  </dialog>
+
   <footer class="border-t border-slate-800 bg-slate-900 py-12 text-sm text-slate-300">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <div class="grid gap-8 md:grid-cols-3">
@@ -366,6 +395,17 @@
             card.classList.toggle('hidden', !matches);
           });
         });
+      });
+
+      const reportDialog = document.getElementById('allure-report-dialog');
+      const reportPreviewButton = document.querySelector('[data-open-allure-report]');
+
+      reportPreviewButton.addEventListener('click', () => reportDialog.showModal());
+      reportDialog.addEventListener('click', (event) => {
+        if (event.target === reportDialog) reportDialog.close();
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && reportDialog.open) reportDialog.close();
       });
     })();
   </script>
